@@ -555,7 +555,10 @@
   "fai": "Peschi un ruolo segreto, tranne lo sceriffo che si rivela a tutti, e cerchi di capire chi sta con chi. Spari, schivi, ti ripari dietro barili e bevi birra per recuperare vita. Se fai il fuorilegge vuoi lo sceriffo morto, se sei il rinnegato devi restare l'ultimo in piedi.",
   "id": "bang",
   "by": "Emiliano Sciarra",
-  "y": 2007
+  "y": 2007,
+  "img": {
+   "box": "bang-scatola.jpg"
+  }
  },
  {
   "n": "Intrighi a Corte",
