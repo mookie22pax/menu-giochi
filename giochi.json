@@ -771,7 +771,10 @@
   "fai": "Ti passi le carte con l'avversario, scegliendo a turno ladri da mandare nelle città e attrezzi per potenziarli. A fine round vince le città chi vi ha la banda più forte, e incassa il bottino. Conta anche tenere d'occhio cosa stai lasciando all'altro.",
   "id": "caper-europe",
   "by": "Unai Rubio",
-  "y": 2022
+  "y": 2022,
+  "img": {
+   "box": "caper-europe-scatola.jpg"
+  }
  },
  {
   "n": "UNO",
@@ -1158,7 +1161,10 @@
   "fai": "Compri pezze di stoffa pagandole in bottoni e in tempo, e le incastri come in un tetris sulla tua trapunta. Chi è più indietro sulla linea del tempo gioca per primo, e i bottoni guadagnati servono a comprare le pezze migliori. A fine partita i buchi costano cari.",
   "id": "patchwork",
   "by": "Uwe Rosenberg",
-  "y": 2014
+  "y": 2014,
+  "img": {
+   "box": "patchwork-scatola.jpg"
+  }
  },
  {
   "n": "Iwari",
