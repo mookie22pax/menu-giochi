@@ -284,7 +284,10 @@
   "fai": "È un gioco di prese: si risponde al colore e la carta più alta porta via la mano. I pesci che catturi diventano le tue carte per il round successivo, mentre chi pesca poco si rifornisce dal mazzo dell'oceano, dove arrivano carte sempre più forti.",
   "id": "fishing",
   "by": "Friedemann Friese",
-  "y": 2024
+  "y": 2024,
+  "img": {
+   "box": "fishing-scatola.jpg"
+  }
  },
  {
   "n": "Labirinto",
@@ -390,7 +393,10 @@
   "fai": "Ti dividi in squadra con gli altri: uno fa il capo spia e conosce le identità segrete, gli altri sono agenti sul campo. Il capo spia può dare un solo indizio per volta, una parola e un numero, e gli agenti devono capire quali nomi collegare. Si vince trovando tutti i propri agenti prima degli avversari, senza mai toccare l'assassino.",
   "id": "nome-in-codice",
   "by": "Vlaada Chvátil",
-  "y": 2015
+  "y": 2015,
+  "img": {
+   "box": "nome-in-codice-scatola.jpg"
+  }
  },
  {
   "n": "Decrypto",
