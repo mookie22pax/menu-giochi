@@ -23,7 +23,10 @@
   "fai": "A ogni turno peschi una tessera e la attacchi al paesaggio comune, poi decidi se metterci sopra uno dei tuoi seguaci come cavaliere, brigante, monaco o contadino. Chiudere città e strade porta punti, e la vera furbizia sta nell'infilarsi nelle costruzioni degli altri per portargliele via.",
   "id": "carcassonne",
   "by": "Klaus-Jürgen Wrede",
-  "y": 2000
+  "y": 2000,
+  "img": {
+   "box": "carcassonne-scatola.jpg"
+  }
  },
  {
   "n": "Ticket to Ride: Europa",
@@ -78,7 +81,10 @@
   "fai": "A ogni round scegli dei dadi da una riserva comune e li incastoni nella tua vetrata, rispettando colori e numeri richiesti e senza mai mettere vicini due dadi uguali. Obiettivi pubblici e segreti premiano chi pianifica meglio il proprio mosaico.",
   "id": "sagrada",
   "by": "Adrian Adamescu, Daryl Andrews",
-  "y": 2017
+  "y": 2017,
+  "img": {
+   "box": "sagrada-scatola.jpg"
+  }
  },
  {
   "n": "Deep Sea Adventure",
@@ -1838,7 +1844,10 @@
   "fai": "A ogni turno prendi merci dalle banchine oppure usi un edificio per trasformarle. Costruisci edifici tuoi che anche gli altri possono usare pagandoti, e compri navi. Ma a fine round devi sfamare i lavoratori, e trovare il cibo diventa sempre più impegnativo.",
   "id": "le-havre",
   "by": "Uwe Rosenberg",
-  "y": 2008
+  "y": 2008,
+  "img": {
+   "box": "le-havre-scatola.jpg"
+  }
  },
  {
   "n": "The Castles of Burgundy",
