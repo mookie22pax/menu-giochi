@@ -467,8 +467,11 @@
   "tema": "Un mazzo di carte trasparenti con disegni semplicissimi: cerchi, frecce, omini, onde, stelle. Sovrapposti e mossi con fantasia diventano qualsiasi cosa.",
   "fai": "Peschi un enigma da far indovinare, che sia un film, un oggetto o un personaggio famoso, e lo rappresenti senza parlare, componendo e animando le carte trasparenti. Gli altri fanno a gara per indovinare per primi.",
   "id": "imagine",
-  "by": "Shingo Fujita, Shotaro Nakashima, Hiromi Oikawa",
-  "y": 2015
+  "by": "Shintaro Ono, Shingo Fujita, Motoyuki Ohki, Hiromi Oikawa, Shotaro Nakashima",
+  "y": 2015,
+  "img": {
+   "box": "imagine-scatola.jpg"
+  }
  },
  {
   "n": "Landmarks",
@@ -1219,11 +1222,14 @@
    "Scommessa e bluff",
    "Alleanze"
   ],
-  "tema": "Uno scontro politico combattuto a colpi di monete, su una mappa esagonale di province da assegnare alle diverse fazioni.",
-  "fai": "Investi monete per conquistare il controllo delle province più importanti, cercando di capire dove puntano gli avversari e quando conviene stringere un'alleanza. Il risultato resta in bilico fino all'ultimo, e una partita dura pochi minuti.",
+  "tema": "Grandi sovrani e condottieri della storia seduti allo stesso tavolo. Lo scontro può svolgersi nelle province romane, tra le tribù celtiche, nei domini dell'Italia medievale, nell'impero inca, alla corte ottomana o nell'Inghilterra preindustriale: ogni volta tre fazioni, rappresentate da monete d'oro, d'argento e di bronzo, si contendono il territorio.",
+  "fai": "Non hai una fazione fissa: piazzi le monete sulle tessere esagonali per decidere chi controlla ogni territorio, manovrando tutte e tre le fazioni a tuo vantaggio e cambiando schieramento anche più volte. Alla fine una fazione prevale sulle altre e vince chi si è alleato con lei. Una partita dura una ventina di minuti.",
   "id": "dominance",
   "by": "Michele Quondam",
-  "y": 2025
+  "y": 2025,
+  "img": {
+   "box": "dominance-scatola.jpg"
+  }
  },
  {
   "n": "Umbrella",
