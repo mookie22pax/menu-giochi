@@ -1414,7 +1414,10 @@
   "fai": "Guidi una fazione che segue regole tutte sue: c'è chi costruisce e controlla, chi obbedisce a un decreto sempre più rigido, chi semina simpatizzanti per poi insorgere, chi stringe alleanze e le tradisce. Vince chi arriva per primo a 30 punti, e capire come gioca chi ti siede accanto è metà della partita.",
   "id": "root",
   "by": "Cole Wehrle",
-  "y": 2018
+  "y": 2018,
+  "img": {
+   "box": "root-scatola.jpg"
+  }
  },
  {
   "n": "Spirit Island",
@@ -1476,7 +1479,10 @@
   "fai": "Ogni fazione ha poteri unici che rompono le regole: chi vede il futuro, chi controlla i viaggi, chi conosce il deserto. Raccogli spezia, compri carte all'asta, stringi alleanze e combatti con piani di battaglia segreti per controllare le roccaforti del pianeta. Il tradimento è sempre dietro l'angolo.",
   "id": "dune",
   "by": "Bill Eberle, Jack Kittredge, Peter Olotka",
-  "y": 1979
+  "y": 1979,
+  "img": {
+   "box": "dune-scatola.jpg"
+  }
  },
  {
   "n": "El Grande",
@@ -2036,7 +2042,10 @@
   "fai": "Giri attorno al tabellone comprando tessere di monaci, campi e capanni da piazzare nel tuo giardino, al sole o all'ombra. Al sole danno benedizioni, all'ombra danno risorse. Per vincere devi bilanciare le due cose, perché a fine partita conta il valore più basso tra le due.",
   "id": "heaven-ale",
   "by": "Michael Kiesling, Andreas Schmidt",
-  "y": 2017
+  "y": 2017,
+  "img": {
+   "box": "heaven-ale-scatola.jpg"
+  }
  },
  {
   "n": "In the Year of the Dragon",
