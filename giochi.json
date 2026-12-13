@@ -2024,5 +2024,35 @@
   "id": "superclub",
   "by": "Audun Egenberg",
   "y": 2020
+ },
+ {
+  "n": "Golden Cup",
+  "p": "family",
+  "min": 1,
+  "max": 6,
+  "best": "4",
+  "t": [
+   60,
+   60
+  ],
+  "w": 1.7,
+  "by": "Simone Luciani, Gabriele Bubola",
+  "y": 2024,
+  "cats": [
+   "Fantasy",
+   "Sport"
+  ],
+  "mech": [
+   "Costruzione del sacchetto",
+   "Dadi",
+   "Sfide uno contro uno",
+   "Finale"
+  ],
+  "tema": "Nel regno è scoppiata la febbre per la Fantasfera, uno sport nuovissimo: creature di ogni tipo arrivano da ogni angolo con il sogno di diventare campioni. Gli stadi sono pieni, le bandiere sventolano, ma solo una squadra alzerà la leggendaria Golden Cup.",
+  "fai": "Sei l'allenatore di una squadra. A ogni round migliori la tua rosa aggiungendo nuovi giocatori al tuo sacchetto, poi affronti un avversario in una partita uno contro uno, mentre gli altri si sfidano sugli altri campi. Le vittorie portano punti fama, e dopo sei round i due allenatori più famosi si giocano la finale.",
+  "id": "golden-cup",
+  "img": {
+   "box": "golden-cup-scatola.jpg"
+  }
  }
 ]
