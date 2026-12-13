@@ -232,7 +232,10 @@
   "fai": "Aiuti le gilde a costruire nuovi edifici seguendo i loro progetti, pagando con i frutti del bosco. Il valore della frutta al mercato cambia di continuo, e chi impara a manovrarlo meglio arriva in cima all'albero.",
   "id": "tree-society",
   "by": "Matthew Dunstan, Brett J. Gilbert",
-  "y": 2024
+  "y": 2024,
+  "img": {
+   "box": "tree-society-scatola.jpg"
+  }
  },
  {
   "n": "Lata",
@@ -1278,7 +1281,10 @@
   "fai": "Sulla tua griglia di ombrelli fai scorrere un ombrello nuovo da un lato, spingendone fuori un altro dal lato opposto. Lo scopo è comporre le figure richieste dalle tessere con quattro ombrelli dello stesso colore. È un rompicapo rilassante, ognuno sul suo tabellone.",
   "id": "umbrella",
   "by": "Flavien Dauphin, Benoit Turpin",
-  "y": 2024
+  "y": 2024,
+  "img": {
+   "box": "umbrella-scatola.jpg"
+  }
  },
  {
   "n": "Whitehall Mystery",
@@ -1339,7 +1345,10 @@
   "fai": "Un giocatore fa il regista e sa cosa succede davvero dietro le finestre; gli altri sono gli osservatori e devono ricostruirlo insieme. Il regista non può parlare: comunica solo con le carte che gioca. Tutti vincono se riescono a scoprire il colpevole in tempo.",
   "id": "rear-window",
   "by": "Prospero Hall",
-  "y": 2022
+  "y": 2022,
+  "img": {
+   "box": "rear-window-scatola.jpg"
+  }
  },
  {
   "n": "Root",
