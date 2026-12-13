@@ -1828,7 +1828,10 @@
   "fai": "Giochi carte regione per prendere tessere dai mercati e piazzarle nella tua plancia. Completare zone ti fa guadagnare punti e azioni bonus, e le carte che scegli determinano cosa potrai fare dopo. È il fratello più snello di Castles of Burgundy, senza dadi.",
   "id": "the-castles-of-tuscany",
   "by": "Stefan Feld",
-  "y": 2020
+  "y": 2020,
+  "img": {
+   "box": "the-castles-of-tuscany-scatola.jpg"
+  }
  },
  {
   "n": "Terra Mystica: L'Era delle Scoperte",
