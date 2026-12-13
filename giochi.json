@@ -105,7 +105,10 @@
   "fai": "Tiri i dadi per scendere sempre più a fondo e raccogliere forzieri, ma ogni tesoro che ti porti dietro consuma aria anche per gli altri. Devi capire quando è il momento di risalire: chi resta sotto quando l'ossigeno finisce perde tutto il bottino.",
   "id": "deep-sea-adventure",
   "by": "Jun Sasaki, Goro Sasaki",
-  "y": 2014
+  "y": 2014,
+  "img": {
+   "box": "deep-sea-adventure-scatola.jpg"
+  }
  },
  {
   "n": "Galaxy Trucker",
