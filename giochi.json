@@ -554,7 +554,10 @@
   "fai": "A ogni turno giochi tre carte personaggio: una per far salire o scendere una famiglia nella stima della Regina, una nei tuoi possedimenti e una in quelli di un avversario. Cerchi di favorire le famiglie che ti fanno comodo e di realizzare i tuoi obiettivi segreti, senza farti scoprire troppo presto.",
   "id": "intrighi-a-corte",
   "by": "Romaric Galonnier, Anthony Perone",
-  "y": 2024
+  "y": 2024,
+  "img": {
+   "box": "intrighi-a-corte-scatola.jpg"
+  }
  },
  {
   "n": "Insalata di Punti",
