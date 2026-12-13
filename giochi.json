@@ -203,7 +203,10 @@
   "fai": "Paghi con il raccolto le nuove specie di alberi e le pianti nella tua riserva, disponendole secondo gli schemi richiesti dai compiti. Ogni compito completato libera spazio sulla tua plancia e fa crescere la produzione di frutti, fino a quando qualcuno ha raccolto abbastanza da chiudere la partita.",
   "id": "click-a-tree",
   "by": "Uwe Rosenberg",
-  "y": 2025
+  "y": 2025,
+  "img": {
+   "box": "click-a-tree-scatola.jpg"
+  }
  },
  {
   "n": "Tree Society",
@@ -685,7 +688,10 @@
   "fai": "È un gioco di prese cooperativo: in ogni missione alcuni di voi devono vincere certe carte precise, e tutti devono collaborare perché ci riescano. Potete comunicare pochissimo, quasi solo con le carte che giocate. Le missioni del diario di bordo diventano via via più difficili.",
   "id": "the-crew-alla-scoperta-del-pianeta-nove",
   "by": "Thomas Sing",
-  "y": 2019
+  "y": 2019,
+  "img": {
+   "box": "the-crew-scatola.jpg"
+  }
  },
  {
   "n": "Compile",
@@ -1301,7 +1307,10 @@
   "fai": "Un giocatore è Jack e si muove in segreto per la città, segnando il suo percorso su un foglio. Gli altri sono gli investigatori: collaborano per seguire gli indizi, sbarrargli la strada e catturarlo prima che riesca a portare a termine il suo piano.",
   "id": "whitehall-mystery",
   "by": "Gabriele Mari, Gianluca Santopietro",
-  "y": 2017
+  "y": 2017,
+  "img": {
+   "box": "whitehall-mystery-scatola.jpg"
+  }
  },
  {
   "n": "Rear Window",
