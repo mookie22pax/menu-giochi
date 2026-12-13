@@ -18,9 +18,9 @@ h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.05;margin:0}
 .wrap{max-width:1240px;margin:0 auto}
 button,input,select{font:inherit}
 :focus-visible{outline:3px solid var(--sun);outline-offset:2px}
-.gauge{display:inline-flex;flex-direction:column-reverse;gap:2px;vertical-align:middle}
+.gauge{display:inline-flex;flex-direction:column;gap:2px;vertical-align:middle}
 .gauge i{width:9px;height:5px;border-radius:2px;background:var(--line);display:block}
-.gauge i.on{background:var(--pc,var(--ink))}
+
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -60,9 +60,9 @@ select.chip option{color:#14201c}
       <option value="120">Fino a 2 ore</option>
      </select>
      <select id="sort" class="chip" aria-label="Ordine">
-      <option value="az">Ordine: A–Z</option>
-      <option value="heavy">Dal più impegnativo</option>
       <option value="light">Dal più leggero</option>
+      <option value="heavy">Dal più impegnativo</option>
+      <option value="az">Ordine: A–Z</option>
      </select>
      <button class="chip" id="f2" aria-pressed="false">Duel · solo per due</button>
      <button class="chip" id="fc" aria-pressed="false">Co-op · collaborativi</button>
@@ -108,10 +108,9 @@ nav.portate a small{color:var(--sun);font-weight:700}
 <nav class="portate" aria-label="Portate"><div class="scroll" id="nav"></div></nav>
 
 <style>
-section.portata{background:color-mix(in srgb,var(--pc) 9%,var(--bg))}
-section.portata:nth-child(even){background:color-mix(in srgb,var(--pc) 13%,var(--bg))}
+section.portata{background:color-mix(in srgb,var(--pc) 16%,var(--bg))}
 .ph{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;border-bottom:3px solid var(--pc);padding-bottom:10px;margin-bottom:6px}
-.ph h2{font-size:clamp(28px,4vw,38px);color:color-mix(in srgb,var(--pc) 75%,var(--ink))}
+.ph h2{font-size:clamp(28px,4vw,38px);color:color-mix(in srgb,var(--pc) 50%,var(--ink))}
 .ph p{margin:0;color:var(--mute)}
 .list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:0 36px}
 .item{display:grid;grid-template-columns:72px minmax(0,1fr);gap:14px;align-items:center;padding:16px 0;border:0;border-bottom:1px dashed color-mix(in srgb,var(--pc) 35%,var(--line));background:none;text-align:left;color:inherit;cursor:pointer;width:100%}
@@ -121,7 +120,7 @@ section.portata:nth-child(even){background:color-mix(in srgb,var(--pc) 13%,var(-
 .item h3{font-size:21px;font-weight:600}
 .meta{display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px;color:var(--mute);font-size:14px;margin-top:4px}
 .meta b{color:var(--ink);font-weight:700}
-.meta .wt{display:inline-flex;align-items:center;gap:6px}
+.meta .wt{display:flex;align-items:center;gap:6px;flex-basis:100%}
 .tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
 .tag{font-size:13px;font-weight:700;border-radius:6px;padding:2px 8px}
 .t2{background:var(--sun);color:var(--sun-ink)}
@@ -152,12 +151,12 @@ dialog::backdrop{background:#04140fcc}
 .dbody h2{font-size:clamp(30px,5vw,42px)}
 .sub{color:var(--mute);margin-top:6px}
 .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:18px 0}
-.stat{background:color-mix(in srgb,var(--pc) 82%,#000);color:#fff;border-radius:12px;padding:12px}
+.stat{background:color-mix(in srgb,var(--pc) 66%,#000);color:#fff;border-radius:12px;padding:12px}
 .stat span{display:block;font-size:13px;opacity:.8}
 .stat b{font-family:Fraunces,serif;font-size:24px;font-weight:800;line-height:1.1}
 .stat small{display:block;font-size:13px;opacity:.85;margin-top:2px}
 .stat.w{display:flex;justify-content:space-between;gap:8px}
-.stat .gauge i{width:16px;height:7px;background:#ffffff38}.stat .gauge i.on{background:var(--sun)}
+.stat .gauge i{width:16px;height:7px;background:#ffffff38}.stat .gauge{background:#00000038;padding:4px;border-radius:5px;align-self:flex-start}
 .stat.pt b{font-size:19px}
 @media(max-width:560px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .dbody h4{margin:0 0 6px;font-size:14px;color:var(--mute);font-weight:700}
@@ -171,23 +170,24 @@ dialog::backdrop{background:#04140fcc}
 <script>
 {
 const PORTATE=[
- {id:'family',n:'Family & leggeri',d:'Regole in cinque minuti, divertimento per tutti.',c:'#3f9b4a'},
- {id:'party',n:'Party & gruppi',d:'Risate, parole e tanta gente attorno al tavolo.',c:'#e0457b'},
- {id:'carte',n:'Giochi di carte',d:'Un mazzo, una mano, mille decisioni.',c:'#2f7bd6'},
- {id:'classici',n:'Classici di casa',d:'Quelli che conosciamo tutti, da sempre.',c:'#c47a1a'},
- {id:'astratti',n:'Astratti',d:'Pochi pezzi, niente fortuna, tanta testa.',c:'#7a5bd6'},
- {id:'investigativi',n:'Investigativi & deduzione',d:'Indizi, sospetti e colpi di scena.',c:'#4a5d75'},
- {id:'conquista',n:'Conquista & strategia',d:'Territori da controllare e fazioni asimmetriche.',c:'#c2412d'},
- {id:'wargame',n:'Wargame & storici',d:'La storia sul tavolo, una mossa alla volta.',c:'#7a7330'},
- {id:'gestionali',n:'Gestionali',d:'Risorse, motori e piani a lungo termine.',c:'#1f8a8a'}
+ {id:'family',n:'Family',d:'Regole in cinque minuti, divertimento per tutti.',c:'#2e8b3e'},
+ {id:'party',n:'Party',d:'Risate, parole e tanta gente attorno al tavolo.',c:'#f2b705'},
+ {id:'carte',n:'Carte',d:'Un mazzo, una mano, mille decisioni.',c:'#a77bd9'},
+ {id:'astratti',n:'Astratti',d:'Pochi pezzi, niente fortuna, tanta testa.',c:'#3aa0e0'},
+ {id:'investigativi',n:'Investigativi',d:'Indizi, sospetti e colpi di scena.',c:'#b08a5a'},
+ {id:'strategia',n:'Strategia & Wargames',d:'Territori da conquistare, fazioni asimmetriche e la storia sul tavolo.',c:'#c8322a'},
+ {id:'gestionali',n:'Gestionali',d:'Risorse, motori e piani a lungo termine.',c:'#2456b8'},
+ {id:'classici',n:'I classici',d:'Quelli che conosciamo tutti, da sempre.',c:'#9aa0a6'}
 ];
+const GC=['#1e7b34','#7cc242','#f2c200','#f28c18','#d93025'];
+const dk=(h,k)=>'#'+[1,3,5].map(i=>Math.round(parseInt(h.slice(i,i+2),16)*(1-k)).toString(16).padStart(2,'0')).join('');
 const GAMES=/*DATA*/;
 const W=['Leggero','Medio-leggero','Medio','Impegnativo','Molto impegnativo'];
 const LANG={en:'In inglese',es:'In spagnolo'};
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const wl=w=>w<1.5?W[0]:w<2.25?W[1]:w<3?W[2]:w<3.75?W[3]:W[4];
 const wn=w=>Math.max(1,Math.min(5,Math.round(w)));
-const gauge=w=>'<span class="gauge" aria-hidden="true">'+[1,2,3,4,5].map(i=>`<i class="${i<=wn(w)?'on':''}"></i>`).join('')+'</span>';
+const gauge=w=>'<span class="gauge" aria-hidden="true">'+[5,4,3,2,1].map(i=>i<=wn(w)?`<i class="on" style="background:${GC[i-1]}"></i>`:'<i></i>').join('')+'</span>';
 const pl=g=>g.pl||(g.min===g.max?`${g.min}`:`${g.min}–${g.max}`);
 const tm=g=>g.t[0]===g.t[1]?`${g.t[0]} min`:`${g.t[0]}–${g.t[1]} min`;
 const P=Object.fromEntries(PORTATE.map(p=>[p.id,p]));
@@ -198,7 +198,7 @@ function ph(g,kind,small){
  return `<svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Segnaposto: ${lab}">
   <rect width="320" height="180" fill="${c}"/>
   <rect width="320" height="180" fill="${box?'#000':'#fff'}" opacity="${box?'.14':'.10'}"/>
-  ${box?`<g transform="translate(160 90)"><rect x="-58" y="-62" width="116" height="124" rx="8" fill="#0003" transform="translate(6 7)"/><rect x="-58" y="-62" width="116" height="124" rx="8" fill="#fff" opacity=".93"/><text y="${small?'15':'12'}" text-anchor="middle" font-family="Fraunces,serif" font-weight="800" font-size="${small?'46':'40'}" fill="${c}">${esc(ini(g.n))}</text></g>`
+  ${box?`<g transform="translate(160 90)"><rect x="-58" y="-62" width="116" height="124" rx="8" fill="#0003" transform="translate(6 7)"/><rect x="-58" y="-62" width="116" height="124" rx="8" fill="#fff" opacity=".93"/><text y="${small?'15':'12'}" text-anchor="middle" font-family="Fraunces,serif" font-weight="800" font-size="${small?'46':'40'}" fill="${dk(c,.35)}">${esc(ini(g.n))}</text></g>`
   :`<g><rect x="40" y="40" width="70" height="70" rx="8" fill="#fff" opacity=".8" transform="rotate(-8 75 75)"/><rect x="128" y="58" width="70" height="70" rx="8" fill="#fff" opacity=".65" transform="rotate(6 163 93)"/><rect x="214" y="36" width="70" height="70" rx="8" fill="#fff" opacity=".5" transform="rotate(-4 249 71)"/><circle cx="248" cy="132" r="14" fill="#ffc83a"/><circle cx="92" cy="140" r="10" fill="#fff"/></g>`}
   ${small?'':`<text x="160" y="170" text-anchor="middle" font-family="Figtree,sans-serif" font-size="11" fill="#fff" opacity=".85">foto in arrivo</text>`}
  </svg>`;
@@ -207,10 +207,10 @@ const duo=g=>g.max===2;
 const plates=g=>(duo(g)?'<span class="plate t2" title="Solo per due giocatori">Duel</span>':'')+(g.coop?'<span class="plate tc" title="Gioco collaborativo">Co-op</span>':'');
 const tags=g=>g.lang?`<span class="tag tl">${LANG[g.lang]}</span>`:'';
 
-const S={n:0,time:999,duo:false,coop:false,q:'',sort:'az'};
+const S={n:0,time:999,duo:false,coop:false,q:'',sort:'light'};
 const ok=g=>(!S.n||(g.min<=S.n&&S.n<=g.max&&!(g.no||[]).includes(S.n)))&&g.t[0]<=S.time&&(!S.duo||duo(g))&&(!S.coop||g.coop)&&(!S.q||(g.n+' '+(g.by||'')).toLowerCase().includes(S.q));
 const filtering=()=>S.n||S.time<999||S.duo||S.coop||S.q;
-const cmp={az:(a,b)=>a.n.localeCompare(b.n,'it'),heavy:(a,b)=>b.w-a.w,light:(a,b)=>a.w-b.w};
+const cmp={az:(a,b)=>a.n.localeCompare(b.n,'it'),heavy:(a,b)=>b.w-a.w||a.n.localeCompare(b.n,'it'),light:(a,b)=>a.w-b.w||a.n.localeCompare(b.n,'it')};
 
 function render(){
  let any=0;

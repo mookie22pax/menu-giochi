@@ -244,7 +244,7 @@
  },
  {
   "n": "Fishing",
-  "p": "family",
+  "p": "carte",
   "min": 3,
   "max": 5,
   "best": "4",
@@ -1237,7 +1237,7 @@
  },
  {
   "n": "Root",
-  "p": "conquista",
+  "p": "strategia",
   "min": 2,
   "max": 4,
   "best": "4",
@@ -1266,7 +1266,7 @@
  },
  {
   "n": "Spirit Island",
-  "p": "conquista",
+  "p": "strategia",
   "min": 1,
   "max": 4,
   "best": "2",
@@ -1295,7 +1295,7 @@
  },
  {
   "n": "Dune",
-  "p": "conquista",
+  "p": "strategia",
   "min": 2,
   "max": 6,
   "best": "6",
@@ -1326,7 +1326,7 @@
  },
  {
   "n": "El Grande",
-  "p": "conquista",
+  "p": "strategia",
   "min": 2,
   "max": 5,
   "best": "5",
@@ -1351,7 +1351,7 @@
  },
  {
   "n": "Scythe",
-  "p": "conquista",
+  "p": "strategia",
   "min": 1,
   "max": 5,
   "best": "4",
@@ -1382,7 +1382,7 @@
  },
  {
   "n": "Crescent Moon",
-  "p": "conquista",
+  "p": "strategia",
   "min": 4,
   "max": 5,
   "best": "5",
@@ -1407,7 +1407,7 @@
  },
  {
   "n": "The King Is Dead",
-  "p": "conquista",
+  "p": "strategia",
   "min": 2,
   "max": 4,
   "best": "3",
@@ -1434,7 +1434,7 @@
  },
  {
   "n": "Fief: France",
-  "p": "conquista",
+  "p": "strategia",
   "min": 3,
   "max": 6,
   "best": "5–6",
@@ -1463,7 +1463,7 @@
  },
  {
   "n": "Imperial 2030",
-  "p": "conquista",
+  "p": "strategia",
   "min": 2,
   "max": 6,
   "best": "4",
@@ -1490,7 +1490,7 @@
  },
  {
   "n": "Limit",
-  "p": "conquista",
+  "p": "strategia",
   "min": 1,
   "max": 6,
   "pl": "1 o 3–6",
@@ -1520,7 +1520,7 @@
  },
  {
   "n": "Voidfall",
-  "p": "conquista",
+  "p": "strategia",
   "min": 1,
   "max": 4,
   "best": "2–3",
@@ -1549,7 +1549,7 @@
  },
  {
   "n": "Twilight Struggle",
-  "p": "wargame",
+  "p": "strategia",
   "min": 2,
   "max": 2,
   "best": "2",
@@ -1575,7 +1575,7 @@
  },
  {
   "n": "Europe Divided",
-  "p": "wargame",
+  "p": "strategia",
   "min": 2,
   "max": 2,
   "best": "2",
@@ -1601,7 +1601,7 @@
  },
  {
   "n": "Wir sind das Volk!",
-  "p": "wargame",
+  "p": "strategia",
   "min": 2,
   "max": 4,
   "best": "2",
@@ -1627,7 +1627,7 @@
  },
  {
   "n": "Star Wars: Rebellion",
-  "p": "wargame",
+  "p": "strategia",
   "min": 2,
   "max": 4,
   "best": "2",

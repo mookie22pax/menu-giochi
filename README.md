@@ -15,7 +15,7 @@ Modifica `giochi.json` o `template.html`, poi esegui `python3 build.py` e carica
 Il sito si aggiorna da solo in un paio di minuti; l'indirizzo (e il QR) non cambiano.
 
 ## Campi di un gioco
-`n` nome · `p` portata (family, party, carte, classici, astratti, investigativi, conquista, wargame, gestionali) ·
+`n` nome · `p` portata (family, party, carte, astratti, investigativi, strategia, gestionali, classici) ·
 `min`/`max` giocatori · `best` numero ideale · `t` durata [min, max] · `w` peso 1–5 · `by` autore ·
 `coop` collaborativo · `lang` en/es se non in italiano · `exp` espansioni · `cats` categorie · `mech` meccanismi ·
 `tema` primo paragrafo (ambientazione) · `fai` secondo paragrafo (cosa fai).
