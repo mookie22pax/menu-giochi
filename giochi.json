@@ -417,7 +417,10 @@
   "fai": "Ogni squadra ha quattro parole segrete numerate. A turno, il tuo crittografo deve far indovinare ai compagni una sequenza di tre numeri usando solo indizi. Gli avversari però ascoltano tutto, e indizio dopo indizio cercano di capire le tue parole: devi essere chiaro per i tuoi e oscuro per loro.",
   "id": "decrypto",
   "by": "Thomas Dagenais-Lespérance",
-  "y": 2018
+  "y": 2018,
+  "img": {
+   "box": "decrypto-scatola.jpg"
+  }
  },
  {
   "n": "Dixit: Odyssey",
@@ -496,7 +499,10 @@
   "fai": "Si gioca a squadre: la tua guida vede la mappa con le trappole e deve condurre i compagni da una casella all'altra dando indizi di una sola parola. Se i compagni scelgono la casella sbagliata e finiscono in trappola, la spedizione si complica.",
   "id": "landmarks",
   "by": "Rodrigo Dego, Danilo Valente",
-  "y": 2024
+  "y": 2024,
+  "img": {
+   "box": "landmarks-scatola.jpg"
+  }
  },
  {
   "n": "BANG!",
