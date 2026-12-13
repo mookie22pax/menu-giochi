@@ -623,7 +623,10 @@
   "fai": "Giochi carte o combinazioni di carte più alte di quelle sul tavolo per stare in testa al gruppo, come in un classico gioco di scalata. Chi si libera per primo della mano vince la tappa, e dopo varie tappe si incorona il campione.",
   "id": "velonimo",
   "by": "Bruno Cathala",
-  "y": 2020
+  "y": 2020,
+  "img": {
+   "box": "velonimo-scatola.jpg"
+  }
  },
  {
   "n": "The Game: Extreme",
@@ -650,7 +653,10 @@
   "fai": "Tutti insieme dovete giocare le carte su due pile crescenti e due decrescenti, cercando di non bloccarvi. Potete avvisare gli altri di non toccare una pila, ma non dire che numeri avete in mano. Si vince solo se riuscite a smaltire tutto il mazzo.",
   "id": "the-game-extreme",
   "by": "Steffen Benndorf, Reinhard Staupe",
-  "y": 2016
+  "y": 2016,
+  "img": {
+   "box": "the-game-extreme-scatola.jpg"
+  }
  },
  {
   "n": "The Crew: Alla scoperta del Pianeta Nove",
