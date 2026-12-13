@@ -879,7 +879,10 @@
   "fai": "Prendi a turno le carte da una piramide disposta sul tavolo, alcune scoperte e altre coperte, per costruire edifici, raccogliere risorse e innalzare meraviglie. Puoi vincere ai punti, ma anche schiacciando l'avversario con l'esercito o con la superiorità scientifica.",
   "id": "7-wonders-duel",
   "by": "Antoine Bauza, Bruno Cathala",
-  "y": 2015
+  "y": 2015,
+  "img": {
+   "box": "7-wonders-duel-scatola.jpg"
+  }
  },
  {
   "n": "Non t'arrabbiare",
@@ -1779,7 +1782,10 @@
   "fai": "Uno guida la Germania Ovest, l'altro la Germania Est. Costruisci fabbriche, case e infrastrutture per alzare il tenore di vita, giochi eventi storici e cerchi di mantenere la stabilità. Se l'Est accumula troppo malcontento crolla, se resiste fino al 1989 la partita è sua.",
   "id": "wir-sind-das-volk",
   "by": "Richard Sivél, Peer Sylvester",
-  "y": 2014
+  "y": 2014,
+  "img": {
+   "box": "wir-sind-das-volk-scatola.jpg"
+  }
  },
  {
   "n": "Star Wars: Rebellion",
