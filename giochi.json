@@ -1177,7 +1177,10 @@
   "fai": "Ognuno ha il suo Capo sulla plancia. A ogni turno muovi i tuoi pezzi e recluti un nuovo campione da una scelta comune, fino ad avere una squadra completa. Vinci se metti due tuoi campioni accanto al Capo avversario, oppure se lo circondi completamente.",
   "id": "leaders",
   "by": "Hugo Frénoy",
-  "y": 2025
+  "y": 2025,
+  "img": {
+   "box": "leaders-scatola.jpg"
+  }
  },
  {
   "n": "Patchwork",
@@ -1874,7 +1877,10 @@
   "fai": "A ogni turno tiri due dadi e i numeri ti dicono quali tessere puoi prendere dal tabellone comune e dove puoi piazzarle nel tuo feudo. Completare zone dello stesso tipo dà punti e bonus. Le scelte sono tantissime, e ogni dado si può usare in più modi.",
   "id": "the-castles-of-burgundy",
   "by": "Stefan Feld",
-  "y": 2011
+  "y": 2011,
+  "img": {
+   "box": "the-castles-of-burgundy-scatola.jpg"
+  }
  },
  {
   "n": "The Castles of Tuscany",
@@ -1957,7 +1963,10 @@
   "fai": "A ogni round ognuno sceglie un ruolo, come il costruttore, il mercante o il capitano, e tutti eseguono quell'azione, ma chi l'ha scelto ha un vantaggio. Coltivi, produci, vendi e spedisci merci: il segreto è scegliere i ruoli che aiutano te più degli altri.",
   "id": "puerto-rico-1897",
   "by": "Andreas Seyfarth",
-  "y": 2002
+  "y": 2002,
+  "img": {
+   "box": "puerto-rico-1897-scatola.jpg"
+  }
  },
  {
   "n": "Heaven & Ale",
@@ -2012,7 +2021,10 @@
   "fai": "Ogni mese scegli un'azione e assumi cortigiani: contadini, guerrieri, guaritori, artigiani. Sai già quando arriveranno le disgrazie, e devi prepararti in tempo. Gli eventi sono spietati, e chi ha pianificato peggio perde persone e punti.",
   "id": "in-the-year-of-the-dragon",
   "by": "Stefan Feld",
-  "y": 2007
+  "y": 2007,
+  "img": {
+   "box": "in-the-year-of-the-dragon-scatola.jpg"
+  }
  },
  {
   "n": "Kepler-3042",
