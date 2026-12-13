@@ -1254,7 +1254,10 @@
   "fai": "Giochi carte dei colori dei territori per piazzarvi tende e totem della tua tribù. Le tende ti fanno vincere le maggioranze nelle regioni, i totem collegati tra loro valgono punti alla fine. Un gioco di poche regole e molte scelte difficili.",
   "id": "iwari",
   "by": "Michael Schacht",
-  "y": 2020
+  "y": 2020,
+  "img": {
+   "box": "iwari-scatola.jpg"
+  }
  },
  {
   "n": "Dominance",
@@ -1493,7 +1496,10 @@
   "fai": "A ogni round giochi una carta potere per decidere l'ordine di turno e quanti cavalieri puoi mandare in campo, poi scegli un'azione speciale. Periodicamente si contano le maggioranze nelle regioni: chi ha più cavalieri prende più punti. Il castello nasconde mosse a sorpresa.",
   "id": "el-grande",
   "by": "Wolfgang Kramer, Richard Ulrich",
-  "y": 1995
+  "y": 1995,
+  "img": {
+   "box": "el-grande-scatola.jpg"
+  }
  },
  {
   "n": "Scythe",
@@ -1579,7 +1585,10 @@
   "fai": "Non sei una fazione, ma una famiglia nobile che manovra tutte e tre: giochi carte per spostare seguaci nelle regioni e decidere chi le controlla. A fine partita vince chi ha puntato sulla fazione giusta, ma se i Sassoni arrivano troppo forti perdete tutti.",
   "id": "the-king-is-dead",
   "by": "Peer Sylvester",
-  "y": 2015
+  "y": 2015,
+  "img": {
+   "box": "the-king-is-dead-scatola.jpg"
+  }
  },
  {
   "n": "Fief: France",
