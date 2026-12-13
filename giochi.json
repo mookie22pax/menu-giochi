@@ -1716,7 +1716,10 @@
   "fai": "Uno gioca gli USA, l'altro l'URSS. Ogni carta è un evento storico, dal Piano Marshall alla crisi dei missili di Cuba, e puoi giocarla per il suo effetto o per piazzare influenza, organizzare colpi di stato e conquistare paesi. Attento però: alcune carte aiutano l'avversario, e far salire troppo la tensione nucleare fa perdere la partita.",
   "id": "twilight-struggle",
   "by": "Ananda Gupta, Jason Matthews",
-  "y": 2005
+  "y": 2005,
+  "img": {
+   "box": "twilight-struggle-scatola.jpg"
+  }
  },
  {
   "n": "Europe Divided",
@@ -1743,7 +1746,10 @@
   "fai": "Uno gioca l'Occidente, l'altro la Russia. Usi le carte per piazzare influenza, spingere i paesi verso le tue alleanze o destabilizzare quelle dell'avversario. Il gioco ripercorre in un'ora gli ultimi trent'anni di storia europea.",
   "id": "europe-divided",
   "by": "Chris Marling, David Thompson",
-  "y": 2020
+  "y": 2020,
+  "img": {
+   "box": "europe-divided-scatola.jpg"
+  }
  },
  {
   "n": "Wir sind das Volk!",
