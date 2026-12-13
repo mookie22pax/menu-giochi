@@ -380,7 +380,10 @@
   "fai": "Ogni round programmi in segreto le prossime cinque mosse del tuo robot con delle carte, poi tutti le eseguono insieme. Spinte, colpi di laser e nastri imprevisti mandano all'aria i piani migliori: vince chi tocca per primo tutti i checkpoint nell'ordine giusto.",
   "id": "robo-rally",
   "by": "Richard Garfield, Michael Davis",
-  "y": 1994
+  "y": 1994,
+  "img": {
+   "box": "robo-rally-scatola.jpg"
+  }
  },
  {
   "n": "Nome in Codice",
