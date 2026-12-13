@@ -180,7 +180,10 @@
   "fai": "A ogni round tirate i dadi di nascosto e li piazzate a turno sui comandi: assetto, velocità, flap, carrello, freni e radio per liberare lo spazio aereo. Il bello è che non potete discutere la strategia: dovete capirvi solo guardando dove l'altro mette i suoi dadi.",
   "id": "sky-team",
   "by": "Eric Hibbler, Adrien Rives",
-  "y": 2024
+  "y": 2024,
+  "img": {
+   "box": "sky-team-scatola.jpg"
+  }
  },
  {
   "n": "Click a Tree",
