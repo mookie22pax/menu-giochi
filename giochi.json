@@ -251,8 +251,11 @@
   "tema": "Il Portogallo degli anni Cinquanta, quando le fabbriche di conserve davano lavoro a interi villaggi di pescatori e le scatolette di sardine e sgombri partivano per mezzo mondo.",
   "fai": "Gestisci un conservificio. All'inizio di ogni round rinunci a qualche azione per accaparrarti il pesce migliore, poi produci le scatolette e le consegni ai mercati. Con i guadagni compri le carte che a fine partita valgono punti.",
   "id": "lata",
-  "by": "Costa, Rôla",
-  "y": 2023
+  "by": "David M. Santos-Mendes",
+  "y": 2023,
+  "img": {
+   "box": "lata-scatola.jpg"
+  }
  },
  {
   "n": "Fishing",
@@ -739,7 +742,10 @@
   "fai": "A ogni round scegli in segreto un personaggio, ognuno con un potere speciale: l'assassino elimina qualcuno, il ladro ruba, l'architetto costruisce di più. Poi raccogli oro e costruisci quartieri. Capire chi hanno preso gli altri è metà del gioco.",
   "id": "citadels",
   "by": "Bruno Faidutti",
-  "y": 2000
+  "y": 2000,
+  "img": {
+   "box": "citadels-scatola.jpg"
+  }
  },
  {
   "n": "Caper: Europe",
