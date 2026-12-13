@@ -1038,6 +1038,7 @@
   ],
   "w": 2.31,
   "exp": [
+   "Coccinella e Zanzara (già incluse)",
    "Onisco"
   ],
   "cats": [
@@ -1053,7 +1054,10 @@
   "fai": "A turno aggiungi un insetto all'alveare o ne sposti uno già in gioco, seguendo le regole di movimento di ogni specie. Lo scopo è circondare completamente l'ape regina avversaria, proteggendo la tua.",
   "id": "hive-pocket",
   "by": "John Yianni",
-  "y": 2001
+  "y": 2001,
+  "img": {
+   "box": "hive-pocket-scatola.jpg"
+  }
  },
  {
   "n": "Othello",
