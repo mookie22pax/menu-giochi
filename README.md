@@ -18,5 +18,5 @@ Il sito si aggiorna da solo in un paio di minuti; l'indirizzo (e il QR) non camb
 `n` nome · `p` portata (family, party, carte, astratti, investigativi, strategia, gestionali, classici) ·
 `min`/`max` giocatori · `best` numero ideale · `t` durata [min, max] · `w` peso 1–5 · `by` autore ·
 `coop` collaborativo · `lang` en/es se non in italiano · `exp` espansioni · `cats` categorie · `mech` meccanismi ·
-`y` anno della prima edizione · `tema` primo paragrafo (ambientazione) · `fai` secondo paragrafo (cosa fai).
+`img` foto ({"box": file scatola, "tavolo": file al tavolo} nella cartella foto/) · `y` anno della prima edizione · `tema` primo paragrafo (ambientazione) · `fai` secondo paragrafo (cosa fai).
 "Duel" compare da solo quando `max` è 2.

@@ -116,7 +116,7 @@ section.portata{background:color-mix(in srgb,var(--pc) var(--tn,10%),var(--bg))}
 .item{display:grid;grid-template-columns:72px minmax(0,1fr);gap:14px;align-items:center;padding:16px 0;border:0;border-bottom:1px dashed color-mix(in srgb,var(--pc) 35%,var(--line));background:none;text-align:left;color:inherit;cursor:pointer;width:100%}
 .item:hover h3{text-decoration:underline;text-decoration-color:var(--pc);text-decoration-thickness:3px;text-underline-offset:4px}
 .thumb{width:72px;height:72px;border-radius:10px;overflow:hidden}
-.thumb svg{width:100%;height:100%;display:block}
+.thumb svg,.thumb img{width:100%;height:100%;display:block;object-fit:cover}
 .item h3{font-size:21px;font-weight:600}
 .meta{display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px;color:var(--mute);font-size:14px;margin-top:4px}
 .meta b{color:var(--ink);font-weight:700}
@@ -142,8 +142,9 @@ dialog::backdrop{background:#04140fcc}
 .close{position:absolute;top:10px;right:10px;z-index:2;width:44px;height:44px;border-radius:50%;border:0;background:#000a;color:#fff;font-size:22px;cursor:pointer}
 .dx{position:relative}
 .gal{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
-.gal figure{flex:0 0 100%;scroll-snap-align:start;margin:0;position:relative;aspect-ratio:16/9}
-.gal svg{width:100%;height:100%;display:block}
+.gal figure{flex:0 0 100%;scroll-snap-align:start;margin:0;position:relative;aspect-ratio:4/3}
+.gal svg,.gal img{width:100%;height:100%;display:block;object-fit:cover}
+.gal img.fit{object-fit:contain;background:color-mix(in srgb,var(--pc) 25%,var(--card));padding:10px}
 .gal figcaption{position:absolute;left:12px;bottom:10px;background:#000a;color:#fff;font-size:13px;padding:3px 10px;border-radius:6px}
 .galnav{display:flex;justify-content:center;gap:8px;padding:10px 0 0}
 .galnav button{min-height:36px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:none;color:var(--ink);cursor:pointer;font-weight:600}
@@ -194,6 +195,8 @@ const P=Object.fromEntries(PORTATE.map(p=>[p.id,p]));
 const ini=n=>n.replace(/[:!]/g,'').split(/\s+/).filter(x=>/^[A-Z0-9]/.test(x)).slice(0,2).map(x=>x[0]).join('')||n[0];
 function ph(g,kind,small){
  const c=P[g.p].c,box=kind==='box';
+ const f=g.img&&g.img[box?'box':'tavolo'];
+ if(f)return `<img src="foto/${esc(f)}" alt="${esc(g.n)}: ${box?'scatola':'al tavolo'}" loading="lazy" class="${box&&!small?'fit':''}">`;
  const lab=box?'Foto della scatola':'Il gioco al tavolo';
  return `<svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Segnaposto: ${lab}">
   <rect width="320" height="180" fill="${c}"/>

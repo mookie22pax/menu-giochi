@@ -138,7 +138,10 @@
   "fai": "Prima, tutti insieme e contro il tempo, assembli la tua nave pescando tubi, motori, cannoni e cabine da un mucchio comune. Poi si parte, e si scopre quanto reggono le saldature: a ogni colpo perdi pezzi, e guadagna chi arriva a destinazione con più merce e la nave ancora intera.",
   "id": "galaxy-trucker",
   "by": "Vlaada Chvátil",
-  "y": 2007
+  "y": 2007,
+  "img": {
+   "box": "galaxy-trucker-scatola.jpg"
+  }
  },
  {
   "n": "Sky Team",
