@@ -22,7 +22,8 @@
   "tema": "Il sud della Francia nel Medioevo, attorno alla città fortificata che dà il nome al gioco. Campi, strade, monasteri e città cinte da mura prendono forma una tessera alla volta, finché il paesaggio riempie il tavolo.",
   "fai": "A ogni turno peschi una tessera e la attacchi al paesaggio comune, poi decidi se metterci sopra uno dei tuoi seguaci come cavaliere, brigante, monaco o contadino. Chiudere città e strade porta punti, e la vera furbizia sta nell'infilarsi nelle costruzioni degli altri per portargliele via.",
   "id": "carcassonne",
-  "by": "Klaus-Jürgen Wrede"
+  "by": "Klaus-Jürgen Wrede",
+  "y": 2000
  },
  {
   "n": "Ticket to Ride: Europa",
@@ -50,7 +51,8 @@
   "tema": "L'Europa di inizio Novecento, da Edimburgo a Costantinopoli: stazioni affollate, gallerie sotto le Alpi, traghetti sul mare e una rete ferroviaria tutta da costruire.",
   "fai": "Raccogli carte vagone dei colori giusti e le usi per conquistare le tratte tra le città, cercando di completare i biglietti segreti che collegano due destinazioni lontane. Se qualcuno ti soffia proprio la tratta che ti serviva, dovrai inventarti un giro più lungo.",
   "id": "ticket-to-ride-europa",
-  "by": "Alan R. Moon"
+  "by": "Alan R. Moon",
+  "y": 2005
  },
  {
   "n": "Sagrada",
@@ -75,7 +77,8 @@
   "tema": "La Sagrada Família di Barcellona, il cantiere senza fine di Gaudí. I maestri vetrai gareggiano per realizzare la vetrata più bella della basilica, un frammento di colore alla volta.",
   "fai": "A ogni round scegli dei dadi da una riserva comune e li incastoni nella tua vetrata, rispettando colori e numeri richiesti e senza mai mettere vicini due dadi uguali. Obiettivi pubblici e segreti premiano chi pianifica meglio il proprio mosaico.",
   "id": "sagrada",
-  "by": "Adrian Adamescu, Daryl Andrews"
+  "by": "Adrian Adamescu, Daryl Andrews",
+  "y": 2017
  },
  {
   "n": "Deep Sea Adventure",
@@ -101,7 +104,8 @@
   "tema": "Un gruppetto di esploratori squattrinati si tuffa da un unico sottomarino in cerca di tesori sui fondali. Il problema è che tutti respirano dalla stessa, piccola riserva d'ossigeno.",
   "fai": "Tiri i dadi per scendere sempre più a fondo e raccogliere forzieri, ma ogni tesoro che ti porti dietro consuma aria anche per gli altri. Devi capire quando è il momento di risalire: chi resta sotto quando l'ossigeno finisce perde tutto il bottino.",
   "id": "deep-sea-adventure",
-  "by": "Jun Sasaki, Goro Sasaki"
+  "by": "Jun Sasaki, Goro Sasaki",
+  "y": 2014
  },
  {
   "n": "Galaxy Trucker",
@@ -133,7 +137,8 @@
   "tema": "Le rotte spaziali del futuro sono piene di meteoriti, pirati e contrabbandieri, e la Corporazione cerca camionisti disposti ad attraversare la galassia su astronavi costruite con pezzi di recupero.",
   "fai": "Prima, tutti insieme e contro il tempo, assembli la tua nave pescando tubi, motori, cannoni e cabine da un mucchio comune. Poi si parte, e si scopre quanto reggono le saldature: a ogni colpo perdi pezzi, e guadagna chi arriva a destinazione con più merce e la nave ancora intera.",
   "id": "galaxy-trucker",
-  "by": "Vlaada Chvátil"
+  "by": "Vlaada Chvátil",
+  "y": 2007
  },
  {
   "n": "Sky Team",
@@ -162,7 +167,8 @@
   "tema": "La cabina di pilotaggio di un aereo di linea in fase di avvicinamento. In due, pilota e copilota, dovete portarlo a terra sano e salvo, in aeroporti via via più difficili tra traffico, vento e piste corte.",
   "fai": "A ogni round tirate i dadi di nascosto e li piazzate a turno sui comandi: assetto, velocità, flap, carrello, freni e radio per liberare lo spazio aereo. Il bello è che non potete discutere la strategia: dovete capirvi solo guardando dove l'altro mette i suoi dadi.",
   "id": "sky-team",
-  "by": "Eric Hibbler, Adrien Rives"
+  "by": "Eric Hibbler, Adrien Rives",
+  "y": 2024
  },
  {
   "n": "Click a Tree",
@@ -190,7 +196,8 @@
   "tema": "Una riserva naturale da far crescere con pazienza: boschi di specie diverse, frutti da raccogliere e un paesaggio da progettare albero dopo albero.",
   "fai": "Paghi con il raccolto le nuove specie di alberi e le pianti nella tua riserva, disponendole secondo gli schemi richiesti dai compiti. Ogni compito completato libera spazio sulla tua plancia e fa crescere la produzione di frutti, fino a quando qualcuno ha raccolto abbastanza da chiudere la partita.",
   "id": "click-a-tree",
-  "by": "Uwe Rosenberg"
+  "by": "Uwe Rosenberg",
+  "y": 2025
  },
  {
   "n": "Tree Society",
@@ -215,7 +222,8 @@
   "tema": "Nel cuore della foresta, tra i rami più alti, una comunità di creature prospera e vuole allargare il quartiere per accogliere nuovi abitanti. Scrittori, architetti, banchieri e botanici lavorano insieme per farla crescere.",
   "fai": "Aiuti le gilde a costruire nuovi edifici seguendo i loro progetti, pagando con i frutti del bosco. Il valore della frutta al mercato cambia di continuo, e chi impara a manovrarlo meglio arriva in cima all'albero.",
   "id": "tree-society",
-  "by": "Matthew Dunstan, Brett J. Gilbert"
+  "by": "Matthew Dunstan, Brett J. Gilbert",
+  "y": 2024
  },
  {
   "n": "Lata",
@@ -240,7 +248,8 @@
   "tema": "Il Portogallo degli anni Cinquanta, quando le fabbriche di conserve davano lavoro a interi villaggi di pescatori e le scatolette di sardine e sgombri partivano per mezzo mondo.",
   "fai": "Gestisci un conservificio. All'inizio di ogni round rinunci a qualche azione per accaparrarti il pesce migliore, poi produci le scatolette e le consegni ai mercati. Con i guadagni compri le carte che a fine partita valgono punti.",
   "id": "lata",
-  "by": "Costa, Rôla"
+  "by": "Costa, Rôla",
+  "y": 2023
  },
  {
   "n": "Fishing",
@@ -265,7 +274,8 @@
   "tema": "Una flottiglia di barche da pesca in mare aperto, a contendersi i banchi di pesce migliori per otto giornate di lavoro.",
   "fai": "È un gioco di prese: si risponde al colore e la carta più alta porta via la mano. I pesci che catturi diventano le tue carte per il round successivo, mentre chi pesca poco si rifornisce dal mazzo dell'oceano, dove arrivano carte sempre più forti.",
   "id": "fishing",
-  "by": "Friedemann Friese"
+  "by": "Friedemann Friese",
+  "y": 2024
  },
  {
   "n": "Labirinto",
@@ -289,7 +299,8 @@
   "tema": "Un labirinto incantato che cambia forma di continuo, con tesori, gufi, fantasmi e scrigni nascosti nei suoi corridoi.",
   "fai": "A ogni turno infili dal bordo la tessera avanzata e spingi un'intera fila, spostando i muri del labirinto. Poi muovi la tua pedina verso il tesoro indicato dalla tua carta segreta, sperando che gli altri non ti chiudano la strada proprio all'ultimo.",
   "id": "labirinto",
-  "by": "Max J. Kobbert"
+  "by": "Max J. Kobbert",
+  "y": 1986
  },
  {
   "n": "Niente da dichiarare",
@@ -313,7 +324,8 @@
   "tema": "Un porto, una nave e una banda di contrabbandieri che cercano di far passare la loro merce sotto il naso della dogana.",
   "fai": "Tiri il dado, ti muovi e raccogli le merci che ti servono per completare il tuo carico, cercando di ricordare dove sono finite quelle degli avversari. Vince chi mette insieme per primo la combinazione giusta senza farsi scoprire.",
   "id": "niente-da-dichiarare",
-  "by": "Detlef Wendt"
+  "by": "Detlef Wendt",
+  "y": 1992
  },
  {
   "n": "Robo Rally",
@@ -340,7 +352,8 @@
   "tema": "Una fabbrica automatizzata piena di nastri trasportatori, laser, ingranaggi rotanti e buche senza fondo, dove robot annoiati organizzano gare clandestine.",
   "fai": "Ogni round programmi in segreto le prossime cinque mosse del tuo robot con delle carte, poi tutti le eseguono insieme. Spinte, colpi di laser e nastri imprevisti mandano all'aria i piani migliori: vince chi tocca per primo tutti i checkpoint nell'ordine giusto.",
   "id": "robo-rally",
-  "by": "Richard Garfield, Michael Davis"
+  "by": "Richard Garfield, Michael Davis",
+  "y": 1994
  },
  {
   "n": "Nome in Codice",
@@ -367,7 +380,8 @@
   "tema": "Due reti di spie rivali si contendono lo stesso campo. Sul tavolo ci sono 25 nomi in codice: dietro ognuno può nascondersi un agente della tua squadra, uno avversario, un passante innocente o, peggio ancora, l'assassino.",
   "fai": "Ti dividi in squadra con gli altri: uno fa il capo spia e conosce le identità segrete, gli altri sono agenti sul campo. Il capo spia può dare un solo indizio per volta, una parola e un numero, e gli agenti devono capire quali nomi collegare. Si vince trovando tutti i propri agenti prima degli avversari, senza mai toccare l'assassino.",
   "id": "nome-in-codice",
-  "by": "Vlaada Chvátil"
+  "by": "Vlaada Chvátil",
+  "y": 2015
  },
  {
   "n": "Decrypto",
@@ -393,7 +407,8 @@
   "tema": "Due squadre di crittografi si scambiano messaggi in codice via radio, mentre i rivali ascoltano ogni parola e cercano di decifrarli.",
   "fai": "Ogni squadra ha quattro parole segrete numerate. A turno, il tuo crittografo deve far indovinare ai compagni una sequenza di tre numeri usando solo indizi. Gli avversari però ascoltano tutto, e indizio dopo indizio cercano di capire le tue parole: devi essere chiaro per i tuoi e oscuro per loro.",
   "id": "decrypto",
-  "by": "Thomas Dagenais-Lespérance"
+  "by": "Thomas Dagenais-Lespérance",
+  "y": 2018
  },
  {
   "n": "Dixit: Odyssey",
@@ -419,7 +434,8 @@
   "tema": "Un mazzo di carte illustrate con immagini oniriche e surreali: draghi di carta, scale che salgono tra le nuvole, case dentro conchiglie. Ogni carta è una piccola storia da interpretare.",
   "fai": "A turno fai il narratore: scegli una carta dalla tua mano e la descrivi con una parola, una frase o un suono. Gli altri giocano la loro carta più simile alla descrizione, poi tutti votano per indovinare quale fosse la tua. Il trucco è non essere né troppo chiaro né troppo misterioso.",
   "id": "dixit-odyssey",
-  "by": "Jean-Louis Roubira"
+  "by": "Jean-Louis Roubira",
+  "y": 2011
  },
  {
   "n": "Imagine",
@@ -442,7 +458,8 @@
   "tema": "Un mazzo di carte trasparenti con disegni semplicissimi: cerchi, frecce, omini, onde, stelle. Sovrapposti e mossi con fantasia diventano qualsiasi cosa.",
   "fai": "Peschi un enigma da far indovinare, che sia un film, un oggetto o un personaggio famoso, e lo rappresenti senza parlare, componendo e animando le carte trasparenti. Gli altri fanno a gara per indovinare per primi.",
   "id": "imagine",
-  "by": "Shingo Fujita, Shotaro Nakashima, Hiromi Oikawa"
+  "by": "Shingo Fujita, Shotaro Nakashima, Hiromi Oikawa",
+  "y": 2015
  },
  {
   "n": "Landmarks",
@@ -466,7 +483,8 @@
   "tema": "Una mappa misteriosa piena di luoghi da esplorare, sentieri e trappole nascoste, da attraversare guidati solo dalle parole di chi conosce la strada.",
   "fai": "Si gioca a squadre: la tua guida vede la mappa con le trappole e deve condurre i compagni da una casella all'altra dando indizi di una sola parola. Se i compagni scelgono la casella sbagliata e finiscono in trappola, la spedizione si complica.",
   "id": "landmarks",
-  "by": "Rodrigo Dego, Danilo Valente"
+  "by": "Rodrigo Dego, Danilo Valente",
+  "y": 2024
  },
  {
   "n": "BANG!",
@@ -500,7 +518,8 @@
   "tema": "Il selvaggio West degli spaghetti western: uno sceriffo, i suoi vice, un gruppo di fuorilegge e un rinnegato si fronteggiano nella polvere della strada principale.",
   "fai": "Peschi un ruolo segreto, tranne lo sceriffo che si rivela a tutti, e cerchi di capire chi sta con chi. Spari, schivi, ti ripari dietro barili e bevi birra per recuperare vita. Se fai il fuorilegge vuoi lo sceriffo morto, se sei il rinnegato devi restare l'ultimo in piedi.",
   "id": "bang",
-  "by": "Emiliano Sciarra"
+  "by": "Emiliano Sciarra",
+  "y": 2007
  },
  {
   "n": "Intrighi a Corte",
@@ -525,7 +544,8 @@
   "tema": "Il grande ricevimento della Regina, dove le famiglie nobili si giocano il favore della corona tra pettegolezzi, spie, guardie e qualche assassino nascosto tra gli invitati.",
   "fai": "A ogni turno giochi tre carte personaggio: una per far salire o scendere una famiglia nella stima della Regina, una nei tuoi possedimenti e una in quelli di un avversario. Cerchi di favorire le famiglie che ti fanno comodo e di realizzare i tuoi obiettivi segreti, senza farti scoprire troppo presto.",
   "id": "intrighi-a-corte",
-  "by": "Romaric Galonnier, Anthony Perone"
+  "by": "Romaric Galonnier, Anthony Perone",
+  "y": 2024
  },
  {
   "n": "Insalata di Punti",
@@ -548,7 +568,8 @@
   "tema": "Un orto pieno di verdure fresche: pomodori, lattuga, carote, cipolle, peperoni e cavoli, da combinare nell'insalata perfetta.",
   "fai": "A ogni turno prendi due verdure oppure una carta punteggio, che ti dice come varranno le verdure che raccogli. Visto che ogni carta è sia ingrediente sia ricetta, devi decidere in fretta cosa ti serve davvero e cosa invece vuoi solo togliere agli altri.",
   "id": "insalata-di-punti",
-  "by": "Molly Johnson, Robert Merlvin, Shawn Stankewich"
+  "by": "Molly Johnson, Robert Merlvin, Shawn Stankewich",
+  "y": 2019
  },
  {
   "n": "Velonimo",
@@ -574,7 +595,8 @@
   "tema": "Una corsa a tappe in bicicletta dove il gruppo è fatto di animali: leoni, tartarughe, conigli e camaleonti pedalano per conquistare la maglia del vincitore.",
   "fai": "Giochi carte o combinazioni di carte più alte di quelle sul tavolo per stare in testa al gruppo, come in un classico gioco di scalata. Chi si libera per primo della mano vince la tappa, e dopo varie tappe si incorona il campione.",
   "id": "velonimo",
-  "by": "Bruno Cathala"
+  "by": "Bruno Cathala",
+  "y": 2020
  },
  {
   "n": "The Game: Extreme",
@@ -600,7 +622,8 @@
   "tema": "Un mazzo di 98 carte numerate e quattro pile da riempire: nessuna storia, solo voi contro il gioco. In questa versione estrema alcune carte nascondono regole speciali che complicano ancora di più le cose.",
   "fai": "Tutti insieme dovete giocare le carte su due pile crescenti e due decrescenti, cercando di non bloccarvi. Potete avvisare gli altri di non toccare una pila, ma non dire che numeri avete in mano. Si vince solo se riuscite a smaltire tutto il mazzo.",
   "id": "the-game-extreme",
-  "by": "Steffen Benndorf, Reinhard Staupe"
+  "by": "Steffen Benndorf, Reinhard Staupe",
+  "y": 2016
  },
  {
   "n": "The Crew: Alla scoperta del Pianeta Nove",
@@ -628,7 +651,8 @@
   "tema": "Un equipaggio di astronauti parte per una missione ai confini del sistema solare, alla ricerca di un misterioso nono pianeta.",
   "fai": "È un gioco di prese cooperativo: in ogni missione alcuni di voi devono vincere certe carte precise, e tutti devono collaborare perché ci riescano. Potete comunicare pochissimo, quasi solo con le carte che giocate. Le missioni del diario di bordo diventano via via più difficili.",
   "id": "the-crew-alla-scoperta-del-pianeta-nove",
-  "by": "Thomas Sing"
+  "by": "Thomas Sing",
+  "y": 2019
  },
  {
   "n": "Compile",
@@ -656,7 +680,8 @@
   "tema": "Due intelligenze artificiali appena nate si sfidano per riscrivere la realtà a propria immagine, scrivendo righe di codice in tre linguaggi di programmazione chiamati Protocolli.",
   "fai": "A inizio partita scegli tre Protocolli, ognuno con le sue carte e il suo stile. Poi giochi carte nelle tre linee cercando di superare l'avversario in valore e di 'compilare' i tuoi Protocolli. Gli effetti delle carte si scatenano a catena: chi compila per primo tutti e tre vince.",
   "id": "compile",
-  "by": "Michael Yang"
+  "by": "Michael Yang",
+  "y": 2025
  },
  {
   "n": "Star Wars: Il Palazzo di Jabba",
@@ -682,7 +707,8 @@
   "tema": "Il palazzo di Jabba the Hutt su Tatooine, pieno di cacciatori di taglie, contrabbandieri e cortigiani pronti a tutto pur di ottenere il favore del boss.",
   "fai": "È un Love Letter: hai in mano una sola carta e a ogni turno ne peschi una e ne giochi una, sfruttando il suo effetto per indovinare o eliminare le carte degli avversari. A fine round vince chi è ancora in gioco con la carta più forte, ma ogni round alcune regole cambiano in base agli accordi di Jabba.",
   "id": "star-wars-il-palazzo-di-jabba",
-  "by": "Seiji Kanai, Justin Kemppainen, Todd Michlitsch"
+  "by": "Seiji Kanai, Justin Kemppainen, Todd Michlitsch",
+  "y": 2022
  },
  {
   "n": "Citadels",
@@ -709,7 +735,8 @@
   "tema": "Una città medievale in pieno sviluppo, dove nobili ambiziosi fanno a gara per costruire i quartieri più prestigiosi con l'aiuto di re, mercanti, architetti, ladri e assassini.",
   "fai": "A ogni round scegli in segreto un personaggio, ognuno con un potere speciale: l'assassino elimina qualcuno, il ladro ruba, l'architetto costruisce di più. Poi raccogli oro e costruisci quartieri. Capire chi hanno preso gli altri è metà del gioco.",
   "id": "citadels",
-  "by": "Bruno Faidutti"
+  "by": "Bruno Faidutti",
+  "y": 2000
  },
  {
   "n": "Caper: Europe",
@@ -734,7 +761,8 @@
   "tema": "Un'Europa da film di rapine: musei, palazzi e caveau di città come Parigi, Roma e Londra, da svaligiare con la banda di ladri più abile.",
   "fai": "Ti passi le carte con l'avversario, scegliendo a turno ladri da mandare nelle città e attrezzi per potenziarli. A fine round vince le città chi vi ha la banda più forte, e incassa il bottino. Conta anche tenere d'occhio cosa stai lasciando all'altro.",
   "id": "caper-europe",
-  "by": "Unai Rubio"
+  "by": "Unai Rubio",
+  "y": 2022
  },
  {
   "n": "UNO",
@@ -758,7 +786,8 @@
   "tema": "Il gioco di carte che non ha bisogno di presentazioni: colori, numeri, cambi di giro e i temutissimi +4.",
   "fai": "A ogni turno scarti una carta dello stesso colore o numero di quella sul tavolo, oppure usi una carta speciale per far saltare il turno, invertire il giro o far pescare chi viene dopo. Quando ti resta una sola carta devi gridare 'UNO!', o rischi la penalità.",
   "id": "uno",
-  "by": "Merle Robbins"
+  "by": "Merle Robbins",
+  "y": 1971
  },
  {
   "n": "7 Wonders Duel",
@@ -786,7 +815,8 @@
   "tema": "Due civiltà dell'antichità crescono fianco a fianco: costruiscono meraviglie come le piramidi e il colosso, sviluppano scienza e commercio e si guardano in cagnesco al confine.",
   "fai": "Prendi a turno le carte da una piramide disposta sul tavolo, alcune scoperte e altre coperte, per costruire edifici, raccogliere risorse e innalzare meraviglie. Puoi vincere ai punti, ma anche schiacciando l'avversario con l'esercito o con la superiorità scientifica.",
   "id": "7-wonders-duel",
-  "by": "Antoine Bauza, Bruno Cathala"
+  "by": "Antoine Bauza, Bruno Cathala",
+  "y": 2015
  },
  {
   "n": "Non t'arrabbiare",
@@ -810,7 +840,8 @@
   "tema": "Il percorso a croce che quasi tutti abbiamo trovato in qualche armadio di casa, discendente diretto dell'antico pachisi indiano.",
   "fai": "Tiri il dado per far uscire le tue pedine e portarle tutte a casa dopo un giro completo del tabellone. Se finisci sulla casella di un avversario lo rimandi alla partenza, e lì il nome del gioco diventa un consiglio molto difficile da seguire.",
   "id": "non-t-arrabbiare",
-  "by": "Gioco tradizionale"
+  "by": "Gioco tradizionale",
+  "y": 1908
  },
  {
   "n": "Il Paroliere",
@@ -835,7 +866,8 @@
   "tema": "Una griglia di dadi con le lettere, una clessidra e una gara contro il tempo a chi ha più vocabolario.",
   "fai": "Si agita la scatola, si gira la clessidra e tutti cercano in silenzio quante più parole possibile, unendo lettere vicine nella griglia. Allo scadere si confrontano le liste: valgono solo le parole che nessun altro ha trovato, e le più lunghe danno più punti.",
   "id": "il-paroliere",
-  "by": "Alan Turoff"
+  "by": "Alan Turoff",
+  "y": 1979
  },
  {
   "n": "RisiKo!",
@@ -860,7 +892,8 @@
   "tema": "Il mondo intero diviso in territori e continenti, conteso da eserciti di carri armati colorati. Il grande classico italiano delle serate infinite.",
   "fai": "Ricevi un obiettivo segreto, che può essere conquistare certi continenti o distruggere un avversario, e cerchi di realizzarlo prima degli altri. A ogni turno piazzi rinforzi, attacchi i territori vicini lanciando i dadi e sposti le truppe. Alleanze e tradimenti sono parte del gioco.",
   "id": "risiko",
-  "by": "Albert Lamorisse, Michael I. Levin"
+  "by": "Albert Lamorisse, Michael I. Levin",
+  "y": 1959
  },
  {
   "n": "Crack!",
@@ -883,7 +916,8 @@
   "tema": "Un mondo alla rovescia in cui essere milionari è un problema: casinò, viaggi di lusso e investimenti disastrosi sono le uniche vie di salvezza.",
   "fai": "Parti con un milione e devi riuscire a sperperarlo tutto prima degli altri. Tiri il dado, giri per il tabellone e cerchi le caselle dove spendere di più, ma attenzione: a volte la fortuna ti fa guadagnare, e allora si ricomincia a spendere.",
   "id": "crack",
-  "by": "Dan Glimne"
+  "by": "Dan Glimne",
+  "y": 1965
  },
  {
   "n": "Alpen Roulette",
@@ -906,7 +940,8 @@
   "tema": "Un piatto di legno con tante piccole buche numerate, una trottola e qualche pallina. Un gioco da osteria di montagna, semplice e rumoroso.",
   "fai": "Metti le palline al centro, fai girare la trottola e la lasci libera: urtandole le spinge nelle buche numerate. Sommi i punti, raddoppi quelli della pallina rossa e togli quelli della verde. Poi tocca al prossimo.",
   "id": "alpen-roulette",
-  "by": "Piet Hein"
+  "by": "Piet Hein",
+  "y": 1965
  },
  {
   "n": "Il Mercante in Fiera",
@@ -930,7 +965,8 @@
   "tema": "Il gioco delle feste di Natale per eccellenza: un mercante, due mazzi di carte illustrate e un banco dove si vende e si compra a colpi di offerte.",
   "fai": "Il mercante mette all'asta le carte e tu compri quelle che ti sembrano fortunate. Poi si scoprono le carte vincenti una alla volta: se la tua resta in gioco fino alla fine vinci il premio più grande. Si può anche rivendere a chi ci crede più di te.",
   "id": "il-mercante-in-fiera",
-  "by": "Gioco tradizionale"
+  "by": "Gioco tradizionale",
+  "y": 1755
  },
  {
   "n": "Twenty Questions",
@@ -955,7 +991,8 @@
   "tema": "Il vecchio gioco dei 'venti indizi', nato come passatempo da salotto e diventato quiz radiofonico e televisivo: una persona, un luogo o una cosa da indovinare.",
   "fai": "Si leggono uno alla volta fino a venti indizi su un misterioso personaggio, luogo o oggetto. Più presto indovini, più punti fai, ma se sbagli perdi il diritto a riprovare. Serve coraggio per buttarsi al terzo indizio.",
   "id": "twenty-questions",
-  "by": "Scott A. Mednick, A. Robert Moog"
+  "by": "Scott A. Mednick, A. Robert Moog",
+  "y": 1988
  },
  {
   "n": "Master Quiz",
@@ -977,7 +1014,8 @@
   "tema": "Un classico quiz da tavolo di cultura generale, con domande su storia, geografia, scienza, sport, spettacolo e tutto quello che sta in mezzo.",
   "fai": "Rispondi alle domande delle varie categorie per avanzare e accumulare punti. Il segreto è sapere un po' di tutto, e trovare la categoria dove gli altri sono più deboli di te.",
   "id": "master-quiz",
-  "by": ""
+  "by": "",
+  "y": 1985
  },
  {
   "n": "Hive Pocket",
@@ -1005,7 +1043,8 @@
   "tema": "Un alveare senza tabellone: api, formiche, cavallette, ragni e coleotteri di bachelite si muovono sul tavolo, ognuno a modo suo. Ricorda gli scacchi, ma ci si gioca ovunque.",
   "fai": "A turno aggiungi un insetto all'alveare o ne sposti uno già in gioco, seguendo le regole di movimento di ogni specie. Lo scopo è circondare completamente l'ape regina avversaria, proteggendo la tua.",
   "id": "hive-pocket",
-  "by": "John Yianni"
+  "by": "John Yianni",
+  "y": 2001
  },
  {
   "n": "Othello",
@@ -1028,7 +1067,8 @@
   "tema": "Una griglia otto per otto e sessantaquattro pedine bianche da una parte e nere dall'altra. Si impara in un minuto, ma per padroneggiarlo serve una vita.",
   "fai": "A turno piazzi una pedina in modo da chiudere in mezzo una fila di pedine avversarie, che vengono girate e diventano tue. A griglia piena vince chi ha più pedine del proprio colore, e le cose possono ribaltarsi fino all'ultima mossa.",
   "id": "othello",
-  "by": "John W. Mollett, Lewis Waterman"
+  "by": "John W. Mollett, Lewis Waterman",
+  "y": 1883
  },
  {
   "n": "Bower",
@@ -1053,7 +1093,8 @@
   "tema": "Gli uccelli giardinieri australiani, che per conquistare un partner costruiscono nidi sontuosi decorati con piume, fiori, conchiglie e sassolini colorati.",
   "fai": "Prendi a turno delle tessere nido e le aggiungi alla tua griglia, cercando di soddisfare le richieste delle uova obiettivo. Metà degli obiettivi li vedi solo tu e metà solo l'avversario: per vincere devi capire i suoi senza svelare i tuoi.",
   "id": "bower",
-  "by": "Pierpaolo Paoletti"
+  "by": "Pierpaolo Paoletti",
+  "y": 2024
  },
  {
   "n": "Leaders",
@@ -1077,7 +1118,8 @@
   "tema": "Due regni in pace da millenni, che regolano le loro rivalità con duelli rituali tra campioni: arcieri, maghi, assassini e creature strane, ognuno con un talento unico.",
   "fai": "Ognuno ha il suo Capo sulla plancia. A ogni turno muovi i tuoi pezzi e recluti un nuovo campione da una scelta comune, fino ad avere una squadra completa. Vinci se metti due tuoi campioni accanto al Capo avversario, oppure se lo circondi completamente.",
   "id": "leaders",
-  "by": "Hugo Frénoy"
+  "by": "Hugo Frénoy",
+  "y": 2025
  },
  {
   "n": "Patchwork",
@@ -1102,7 +1144,8 @@
   "tema": "Due amanti del cucito fanno a gara per realizzare la trapunta più bella, mettendo insieme ritagli di stoffa di ogni forma e colore.",
   "fai": "Compri pezze di stoffa pagandole in bottoni e in tempo, e le incastri come in un tetris sulla tua trapunta. Chi è più indietro sulla linea del tempo gioca per primo, e i bottoni guadagnati servono a comprare le pezze migliori. A fine partita i buchi costano cari.",
   "id": "patchwork",
-  "by": "Uwe Rosenberg"
+  "by": "Uwe Rosenberg",
+  "y": 2014
  },
  {
   "n": "Iwari",
@@ -1128,7 +1171,8 @@
   "tema": "Un'isola mitica all'alba dell'umanità, abitata da tribù sparse tra foreste, tundre, coste, ghiacciai e deserti.",
   "fai": "Giochi carte dei colori dei territori per piazzarvi tende e totem della tua tribù. Le tende ti fanno vincere le maggioranze nelle regioni, i totem collegati tra loro valgono punti alla fine. Un gioco di poche regole e molte scelte difficili.",
   "id": "iwari",
-  "by": "Michael Schacht"
+  "by": "Michael Schacht",
+  "y": 2020
  },
  {
   "n": "Dominance",
@@ -1153,7 +1197,8 @@
   "tema": "Uno scontro politico combattuto a colpi di monete, su una mappa esagonale di province da assegnare alle diverse fazioni.",
   "fai": "Investi monete per conquistare il controllo delle province più importanti, cercando di capire dove puntano gli avversari e quando conviene stringere un'alleanza. Il risultato resta in bilico fino all'ultimo, e una partita dura pochi minuti.",
   "id": "dominance",
-  "by": "Michele Quondam"
+  "by": "Michele Quondam",
+  "y": 2025
  },
  {
   "n": "Umbrella",
@@ -1177,7 +1222,8 @@
   "tema": "Un incrocio di New York visto dall'alto in un giorno di pioggia: gli ombrelli colorati dei passanti si muovono come in una coreografia.",
   "fai": "Sulla tua griglia di ombrelli fai scorrere un ombrello nuovo da un lato, spingendone fuori un altro dal lato opposto. Lo scopo è comporre le figure richieste dalle tessere con quattro ombrelli dello stesso colore. È un rompicapo rilassante, ognuno sul suo tabellone.",
   "id": "umbrella",
-  "by": "Flavien Dauphin, Benoit Turpin"
+  "by": "Flavien Dauphin, Benoit Turpin",
+  "y": 2024
  },
  {
   "n": "Whitehall Mystery",
@@ -1205,7 +1251,8 @@
   "tema": "Londra, 1888. Mentre Jack lo Squartatore terrorizza Whitechapel, nei pressi di Whitehall vengono ritrovati resti umani. Polizia e investigatori danno la caccia a un assassino che si muove nell'ombra.",
   "fai": "Un giocatore è Jack e si muove in segreto per la città, segnando il suo percorso su un foglio. Gli altri sono gli investigatori: collaborano per seguire gli indizi, sbarrargli la strada e catturarlo prima che riesca a portare a termine il suo piano.",
   "id": "whitehall-mystery",
-  "by": "Gabriele Mari, Gianluca Santopietro"
+  "by": "Gabriele Mari, Gianluca Santopietro",
+  "y": 2017
  },
  {
   "n": "Rear Window",
@@ -1233,7 +1280,8 @@
   "tema": "Il celebre film di Hitchcock: un fotografo immobilizzato su una sedia a rotelle osserva le finestre dei vicini con il binocolo, e si convince di aver assistito a un omicidio.",
   "fai": "Un giocatore fa il regista e sa cosa succede davvero dietro le finestre; gli altri sono gli osservatori e devono ricostruirlo insieme. Il regista non può parlare: comunica solo con le carte che gioca. Tutti vincono se riescono a scoprire il colpevole in tempo.",
   "id": "rear-window",
-  "by": "Prospero Hall"
+  "by": "Prospero Hall",
+  "y": 2022
  },
  {
   "n": "Root",
@@ -1262,7 +1310,8 @@
   "tema": "Un grande bosco popolato da animali e conteso tra fazioni rivali: i Gatti del Marchesato vogliono sfruttarlo come una fabbrica, la dinastia degli Uccelli rivuole il suo antico trono, l'Alleanza del bosco prepara la rivolta e un Vagabondo si muove tra tutti facendo i propri affari.",
   "fai": "Guidi una fazione che segue regole tutte sue: c'è chi costruisce e controlla, chi obbedisce a un decreto sempre più rigido, chi semina simpatizzanti per poi insorgere, chi stringe alleanze e le tradisce. Vince chi arriva per primo a 30 punti, e capire come gioca chi ti siede accanto è metà della partita.",
   "id": "root",
-  "by": "Cole Wehrle"
+  "by": "Cole Wehrle",
+  "y": 2018
  },
  {
   "n": "Spirit Island",
@@ -1291,7 +1340,8 @@
   "tema": "Un'isola remota, abitata dal popolo dei Dahan e da antichi spiriti della natura, viene raggiunta da coloni venuti dal mare. Esplorano, costruiscono e devastano la terra, e la loro avanzata si fa più rapida a ogni stagione.",
   "fai": "Sei uno degli spiriti dell'isola, ognuno con poteri suoi: il fulmine, l'oceano, la giungla che cresce senza sosta. Insieme agli altri giocatori espandi la tua presenza, sblocchi poteri sempre più forti e respingi gli invasori, finché la paura non li costringe a lasciare l'isola.",
   "id": "spirit-island",
-  "by": "Eric Reuss"
+  "by": "Eric Reuss",
+  "y": 2017
  },
  {
   "n": "Dune",
@@ -1322,7 +1372,8 @@
   "tema": "Arrakis, il pianeta deserto del romanzo di Frank Herbert, unica fonte della spezia che rende possibili i viaggi tra le stelle. Atreides, Harkonnen, l'Imperatore, la Gilda Spaziale, i Fremen e le Bene Gesserit se lo contendono.",
   "fai": "Ogni fazione ha poteri unici che rompono le regole: chi vede il futuro, chi controlla i viaggi, chi conosce il deserto. Raccogli spezia, compri carte all'asta, stringi alleanze e combatti con piani di battaglia segreti per controllare le roccaforti del pianeta. Il tradimento è sempre dietro l'angolo.",
   "id": "dune",
-  "by": "Bill Eberle, Jack Kittredge, Peter Olotka"
+  "by": "Bill Eberle, Jack Kittredge, Peter Olotka",
+  "y": 1979
  },
  {
   "n": "El Grande",
@@ -1347,7 +1398,8 @@
   "tema": "La Spagna del Quattrocento, divisa in regioni dove le grandi famiglie nobili si contendono il favore del re mandando i loro cavalieri nelle province e intrighi segreti nel castello.",
   "fai": "A ogni round giochi una carta potere per decidere l'ordine di turno e quanti cavalieri puoi mandare in campo, poi scegli un'azione speciale. Periodicamente si contano le maggioranze nelle regioni: chi ha più cavalieri prende più punti. Il castello nasconde mosse a sorpresa.",
   "id": "el-grande",
-  "by": "Wolfgang Kramer, Richard Ulrich"
+  "by": "Wolfgang Kramer, Richard Ulrich",
+  "y": 1995
  },
  {
   "n": "Scythe",
@@ -1378,7 +1430,8 @@
   "tema": "Un'Europa alternativa degli anni Venti, dopo una grande guerra combattuta con giganteschi robot a vapore. Nelle campagne innevate le nazioni si contendono le terre attorno alla misteriosa Fabbrica.",
   "fai": "Guidi una fazione con il suo eroe e i suoi mech: produci risorse, recluti, costruisci, migliori la tua plancia e ti espandi sulla mappa. Gli scontri ci sono ma costano cari; si vince soprattutto con l'efficienza, raggiungendo i traguardi prima degli altri e accumulando monete.",
   "id": "scythe",
-  "by": "Jamey Stegmaier, Alan Stone"
+  "by": "Jamey Stegmaier, Alan Stone",
+  "y": 2016
  },
  {
   "n": "Crescent Moon",
@@ -1403,7 +1456,8 @@
   "tema": "Il Medio Oriente medievale, terra di città splendenti, deserti e montagne, dove un califfo, un sultano, un predicatore, tribù nomadi e un signore della guerra si contendono il potere.",
   "fai": "Ognuno guida una fazione completamente diversa: chi governa e riscuote tasse, chi converte, chi saccheggia, chi si vende al migliore offerente. Ti espandi sulla mappa, negozi, combatti e cerchi di fare più punti nel modo che la tua fazione preferisce.",
   "id": "crescent-moon",
-  "by": "Steven Mathers"
+  "by": "Steven Mathers",
+  "y": 2022
  },
  {
   "n": "The King Is Dead",
@@ -1430,7 +1484,8 @@
   "tema": "La Britannia subito dopo la morte di Re Artù: senza un sovrano, Scozzesi, Gallesi e Britanni si contendono il potere, mentre all'orizzonte premono gli invasori sassoni.",
   "fai": "Non sei una fazione, ma una famiglia nobile che manovra tutte e tre: giochi carte per spostare seguaci nelle regioni e decidere chi le controlla. A fine partita vince chi ha puntato sulla fazione giusta, ma se i Sassoni arrivano troppo forti perdete tutti.",
   "id": "the-king-is-dead",
-  "by": "Peer Sylvester"
+  "by": "Peer Sylvester",
+  "y": 2015
  },
  {
   "n": "Fief: France",
@@ -1459,7 +1514,8 @@
   "tema": "La Francia del XV secolo, tra intrighi dinastici, matrimoni combinati, carestie e guerre. Le grandi casate vogliono il trono e la tiara papale.",
   "fai": "Guidi una famiglia nobile: sposi i tuoi figli per stringere alleanze, compri titoli, conquisti feudi e cerchi di farti eleggere re o papa. Gli accordi con gli altri sono fondamentali e si possono anche vincere partite insieme, ma tradire al momento giusto può valere una corona.",
   "id": "fief-france",
-  "by": "Philippe Mouchebeuf"
+  "by": "Philippe Mouchebeuf",
+  "y": 1981
  },
  {
   "n": "Imperial 2030",
@@ -1486,7 +1542,8 @@
   "tema": "Il mondo del 2030, conteso da sei grandi potenze: Stati Uniti, Europa, Russia, Cina, India e Brasile.",
   "fai": "Non giochi una nazione, ma un investitore internazionale: compri titoli di stato e chi ha più quote di un paese ne prende il comando. Lo guidi tra produzione, flotte, eserciti e tasse, sapendo che il controllo può passare a un altro giocatore in qualsiasi momento. Vince chi ha il portafoglio più ricco.",
   "id": "imperial-2030",
-  "by": "Mac Gerdts"
+  "by": "Mac Gerdts",
+  "y": 2009
  },
  {
   "n": "Limit",
@@ -1516,7 +1573,8 @@
   "by": "Alexandre Poyé",
   "no": [
    2
-  ]
+  ],
+  "y": 2025
  },
  {
   "n": "Voidfall",
@@ -1545,7 +1603,8 @@
   "tema": "Un impero galattico ormai in declino, minacciato da un'oscura forza chiamata Voidborn. Le grandi casate nobiliari si muovono tra le rovine per prendere il potere.",
   "fai": "Guidi una casata: esplori la galassia, colonizzi sistemi, sviluppi industria e tecnologia, costruisci flotte e affronti la minaccia del Vuoto. È un gioco lungo e profondo, dove ogni epoca cambia gli obiettivi, e si può giocare anche in modalità cooperativa.",
   "id": "voidfall",
-  "by": "Nigel Buckle, Dávid Turczi"
+  "by": "Nigel Buckle, Dávid Turczi",
+  "y": 2023
  },
  {
   "n": "Twilight Struggle",
@@ -1571,7 +1630,8 @@
   "tema": "La Guerra Fredda, dal 1945 al 1989: Stati Uniti e Unione Sovietica si sfidano per l'influenza nel mondo, sempre sull'orlo della guerra nucleare.",
   "fai": "Uno gioca gli USA, l'altro l'URSS. Ogni carta è un evento storico, dal Piano Marshall alla crisi dei missili di Cuba, e puoi giocarla per il suo effetto o per piazzare influenza, organizzare colpi di stato e conquistare paesi. Attento però: alcune carte aiutano l'avversario, e far salire troppo la tensione nucleare fa perdere la partita.",
   "id": "twilight-struggle",
-  "by": "Ananda Gupta, Jason Matthews"
+  "by": "Ananda Gupta, Jason Matthews",
+  "y": 2005
  },
  {
   "n": "Europe Divided",
@@ -1597,7 +1657,8 @@
   "tema": "L'Europa dal crollo dell'Unione Sovietica a oggi: Occidente e Russia si contendono l'influenza sui paesi dell'Est, tra allargamento di NATO e Unione Europea, accordi energetici e propaganda.",
   "fai": "Uno gioca l'Occidente, l'altro la Russia. Usi le carte per piazzare influenza, spingere i paesi verso le tue alleanze o destabilizzare quelle dell'avversario. Il gioco ripercorre in un'ora gli ultimi trent'anni di storia europea.",
   "id": "europe-divided",
-  "by": "Chris Marling, David Thompson"
+  "by": "Chris Marling, David Thompson",
+  "y": 2020
  },
  {
   "n": "Wir sind das Volk!",
@@ -1623,7 +1684,8 @@
   "tema": "La Germania divisa, dal 1945 alla caduta del Muro di Berlino nel 1989. Due Stati, due sistemi e una popolazione che guarda oltre il confine.",
   "fai": "Uno guida la Germania Ovest, l'altro la Germania Est. Costruisci fabbriche, case e infrastrutture per alzare il tenore di vita, giochi eventi storici e cerchi di mantenere la stabilità. Se l'Est accumula troppo malcontento crolla, se resiste fino al 1989 la partita è sua.",
   "id": "wir-sind-das-volk",
-  "by": "Richard Sivél, Peer Sylvester"
+  "by": "Richard Sivél, Peer Sylvester",
+  "y": 2014
  },
  {
   "n": "Star Wars: Rebellion",
@@ -1653,7 +1715,8 @@
   "tema": "La guerra civile galattica della trilogia originale di Star Wars: l'Impero schiaccia la galassia con Morte Nera e flotte di Star Destroyer, mentre l'Alleanza Ribelle si nasconde in una base segreta.",
   "fai": "Un lato è l'Impero, che deve scovare la base ribelle e distruggerla. L'altro è la Ribellione, che deve resistere abbastanza a lungo e guadagnare il sostegno della galassia. Gli eroi come Luke, Leia e Vader partono in missione, e le battaglie si combattono con decine di miniature.",
   "id": "star-wars-rebellion",
-  "by": "Corey Konieczka"
+  "by": "Corey Konieczka",
+  "y": 2016
  },
  {
   "n": "Barrage",
@@ -1679,7 +1742,8 @@
   "tema": "Un passato alternativo negli anni Venti, in un mondo segnato dalla crisi energetica. Sulle Alpi, grandi compagnie internazionali costruiscono dighe per trasformare l'acqua in elettricità.",
   "fai": "Guidi una compagnia: costruisci dighe, condotte e centrali usando escavatori e betoniere che restano bloccati per vari turni. Devi intercettare l'acqua prima degli avversari, o sfruttare quella che scende dalle loro dighe, per produrre energia e completare i contratti.",
   "id": "barrage",
-  "by": "Tommaso Battista, Simone Luciani"
+  "by": "Tommaso Battista, Simone Luciani",
+  "y": 2019
  },
  {
   "n": "Le Havre",
@@ -1706,7 +1770,8 @@
   "tema": "Il porto di Le Havre, nel nord della Francia, tra Ottocento e primo Novecento: pesce, legna, argilla e ferro arrivano sulle banchine e diventano navi, cantieri e grandi edifici.",
   "fai": "A ogni turno prendi merci dalle banchine oppure usi un edificio per trasformarle. Costruisci edifici tuoi che anche gli altri possono usare pagandoti, e compri navi. Ma a fine round devi sfamare i lavoratori, e trovare il cibo diventa sempre più impegnativo.",
   "id": "le-havre",
-  "by": "Uwe Rosenberg"
+  "by": "Uwe Rosenberg",
+  "y": 2008
  },
  {
   "n": "The Castles of Burgundy",
@@ -1732,7 +1797,8 @@
   "tema": "La valle della Loira nel Quattrocento, al tempo dei duchi di Borgogna: principi e principesse fanno crescere i loro possedimenti con castelli, città, miniere, pascoli e monasteri.",
   "fai": "A ogni turno tiri due dadi e i numeri ti dicono quali tessere puoi prendere dal tabellone comune e dove puoi piazzarle nel tuo feudo. Completare zone dello stesso tipo dà punti e bonus. Le scelte sono tantissime, e ogni dado si può usare in più modi.",
   "id": "the-castles-of-burgundy",
-  "by": "Stefan Feld"
+  "by": "Stefan Feld",
+  "y": 2011
  },
  {
   "n": "The Castles of Tuscany",
@@ -1758,7 +1824,8 @@
   "tema": "La Toscana del Rinascimento, tra colline, vigneti, cave di marmo, borghi e castelli da far fiorire.",
   "fai": "Giochi carte regione per prendere tessere dai mercati e piazzarle nella tua plancia. Completare zone ti fa guadagnare punti e azioni bonus, e le carte che scegli determinano cosa potrai fare dopo. È il fratello più snello di Castles of Burgundy, senza dadi.",
   "id": "the-castles-of-tuscany",
-  "by": "Stefan Feld"
+  "by": "Stefan Feld",
+  "y": 2020
  },
  {
   "n": "Terra Mystica: L'Era delle Scoperte",
@@ -1784,7 +1851,8 @@
   "tema": "Un mondo fantasy dove popoli diversi, ognuno legato a un tipo di terreno, trasformano il paesaggio per adattarlo alle proprie esigenze e costruire le loro città.",
   "fai": "Scegli una fazione e il suo terreno natale, poi trasformi le regioni attorno a te per poterci costruire case, empori, templi e fortezze. Stare vicino agli altri è utile ma pericoloso, e le innovazioni aprono strade sempre nuove. È un gestionale di grande profondità.",
   "id": "terra-mystica-l-era-delle-scoperte",
-  "by": "Helge Ostertag"
+  "by": "Helge Ostertag",
+  "y": 2023
  },
  {
   "n": "Puerto Rico 1897",
@@ -1809,7 +1877,8 @@
   "tema": "Porto Rico nel 1897, l'anno dell'autonomia dalla Spagna: un'isola da sviluppare con piantagioni di caffè, tabacco, zucchero e indaco, edifici in città e navi per il commercio.",
   "fai": "A ogni round ognuno sceglie un ruolo, come il costruttore, il mercante o il capitano, e tutti eseguono quell'azione, ma chi l'ha scelto ha un vantaggio. Coltivi, produci, vendi e spedisci merci: il segreto è scegliere i ruoli che aiutano te più degli altri.",
   "id": "puerto-rico-1897",
-  "by": "Andreas Seyfarth"
+  "by": "Andreas Seyfarth",
+  "y": 2002
  },
  {
   "n": "Heaven & Ale",
@@ -1836,7 +1905,8 @@
   "tema": "I monasteri medievali, dove i monaci coltivano i loro giardini e producono la birra. Per farla buona servono sia risorse terrene sia la benedizione del cielo.",
   "fai": "Giri attorno al tabellone comprando tessere di monaci, campi e capanni da piazzare nel tuo giardino, al sole o all'ombra. Al sole danno benedizioni, all'ombra danno risorse. Per vincere devi bilanciare le due cose, perché a fine partita conta il valore più basso tra le due.",
   "id": "heaven-ale",
-  "by": "Michael Kiesling, Andreas Schmidt"
+  "by": "Michael Kiesling, Andreas Schmidt",
+  "y": 2017
  },
  {
   "n": "In the Year of the Dragon",
@@ -1862,7 +1932,8 @@
   "tema": "La Cina intorno all'anno Mille. L'anno del Drago porterà siccità, epidemie, tasse e invasioni mongole, e ogni principe deve preparare il suo palazzo a resistere.",
   "fai": "Ogni mese scegli un'azione e assumi cortigiani: contadini, guerrieri, guaritori, artigiani. Sai già quando arriveranno le disgrazie, e devi prepararti in tempo. Gli eventi sono spietati, e chi ha pianificato peggio perde persone e punti.",
   "id": "in-the-year-of-the-dragon",
-  "by": "Stefan Feld"
+  "by": "Stefan Feld",
+  "y": 2007
  },
  {
   "n": "Kepler-3042",
@@ -1888,7 +1959,8 @@
   "tema": "L'anno 3042: l'umanità è pronta a esplorare la galassia, e le nazioni della Terra partono in una gara pacifica per colonizzare nuovi mondi.",
   "fai": "Mandi le tue astronavi a esplorare, colonizzare e terraformare i pianeti della Via Lattea, sviluppando tecnologie sempre più avanzate. Hai però una quantità limitata di energia, materia e antimateria: puoi bruciarle per azioni potenti, ma non tornano più.",
   "id": "kepler-3042",
-  "by": "Simone Cerruti Sola"
+  "by": "Simone Cerruti Sola",
+  "y": 2016
  },
  {
   "n": "E-Mission",
@@ -1916,7 +1988,8 @@
   "tema": "La crisi climatica di oggi, mentre i disastri naturali si moltiplicano. Le grandi aree del mondo devono collaborare per tagliare le emissioni prima che sia troppo tardi.",
   "fai": "Ogni giocatore guida una regione del mondo, con economie e problemi diversi. Insieme dovete ridurre le emissioni sviluppando energia pulita, aiutare i paesi più colpiti e gestire i disastri. Vincete o perdete tutti insieme.",
   "id": "e-mission",
-  "by": "Matt Leacock, Matteo Menapace"
+  "by": "Matt Leacock, Matteo Menapace",
+  "y": 2023
  },
  {
   "n": "Superclub",
@@ -1943,6 +2016,7 @@
   "tema": "Il mondo del calcio visto dalla scrivania di un presidente: calciomercato, stadi, sponsor, allenatori e campionati da vincere stagione dopo stagione.",
   "fai": "Gestisci il tuo club: compri e vendi giocatori, scegli allenatori, migliori lo stadio e affronti le partite di campionato e coppa. Ogni stagione bisogna far quadrare i conti e vincere sul campo, perché la gloria e i soldi vanno di pari passo.",
   "id": "superclub",
-  "by": "Audun Egenberg"
+  "by": "Audun Egenberg",
+  "y": 2020
  }
 ]

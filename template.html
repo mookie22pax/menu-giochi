@@ -239,7 +239,7 @@ function open(id){
   <div class="galnav"><button data-g="0">Scatola</button><button data-g="1">Al tavolo</button></div>
   <div class="dbody">
    <h2 id="dt">${esc(g.n)}${plates(g)}</h2>
-   ${g.by?`<div class="sub">di ${esc(g.by)}</div>`:''}
+   ${g.by||g.y?`<div class="sub">${[g.by?'di '+esc(g.by):'',g.y?esc(g.y):''].filter(Boolean).join(' · ')}</div>`:''}
    ${g.lang?`<div class="tags" style="margin-top:10px">${tags(g)}</div>`:''}
    <div class="stats">
     <div class="stat"><span>Giocatori</span><b>${pl(g)}</b><small>${g.min===g.max?'esattamente':'meglio in '+esc(g.best)}</small></div>
