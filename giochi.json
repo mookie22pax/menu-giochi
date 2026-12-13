@@ -55,7 +55,10 @@
   "fai": "Raccogli carte vagone dei colori giusti e le usi per conquistare le tratte tra le città, cercando di completare i biglietti segreti che collegano due destinazioni lontane. Se qualcuno ti soffia proprio la tratta che ti serviva, dovrai inventarti un giro più lungo.",
   "id": "ticket-to-ride-europa",
   "by": "Alan R. Moon",
-  "y": 2005
+  "y": 2005,
+  "img": {
+   "box": "ticket-to-ride-europa-scatola.jpg"
+  }
  },
  {
   "n": "Sagrada",
@@ -471,7 +474,10 @@
   "fai": "A turno fai il narratore: scegli una carta dalla tua mano e la descrivi con una parola, una frase o un suono. Gli altri giocano la loro carta più simile alla descrizione, poi tutti votano per indovinare quale fosse la tua. Il trucco è non essere né troppo chiaro né troppo misterioso.",
   "id": "dixit-odyssey",
   "by": "Jean-Louis Roubira",
-  "y": 2011
+  "y": 2011,
+  "img": {
+   "box": "dixit-odyssey-scatola.jpg"
+  }
  },
  {
   "n": "Imagine",
