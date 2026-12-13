@@ -841,7 +841,10 @@
   "fai": "A ogni turno scarti una carta dello stesso colore o numero di quella sul tavolo, oppure usi una carta speciale per far saltare il turno, invertire il giro o far pescare chi viene dopo. Quando ti resta una sola carta devi gridare 'UNO!', o rischi la penalità.",
   "id": "uno",
   "by": "Merle Robbins",
-  "y": 1971
+  "y": 1971,
+  "img": {
+   "box": "uno-scatola.jpg"
+  }
  },
  {
   "n": "7 Wonders Duel",
@@ -1020,7 +1023,10 @@
   "fai": "Il mercante mette all'asta le carte e tu compri quelle che ti sembrano fortunate. Poi si scoprono le carte vincenti una alla volta: se la tua resta in gioco fino alla fine vinci il premio più grande. Si può anche rivendere a chi ci crede più di te.",
   "id": "il-mercante-in-fiera",
   "by": "Gioco tradizionale",
-  "y": 1755
+  "y": 1755,
+  "img": {
+   "box": "il-mercante-in-fiera-scatola.jpg"
+  }
  },
  {
   "n": "Twenty Questions",
