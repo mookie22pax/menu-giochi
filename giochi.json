@@ -1543,7 +1543,10 @@
   "fai": "Guidi una fazione con il suo eroe e i suoi mech: produci risorse, recluti, costruisci, migliori la tua plancia e ti espandi sulla mappa. Gli scontri ci sono ma costano cari; si vince soprattutto con l'efficienza, raggiungendo i traguardi prima degli altri e accumulando monete.",
   "id": "scythe",
   "by": "Jamey Stegmaier, Alan Stone",
-  "y": 2016
+  "y": 2016,
+  "img": {
+   "box": "scythe-scatola.jpg"
+  }
  },
  {
   "n": "Crescent Moon",
@@ -1569,7 +1572,10 @@
   "fai": "Ognuno guida una fazione completamente diversa: chi governa e riscuote tasse, chi converte, chi saccheggia, chi si vende al migliore offerente. Ti espandi sulla mappa, negozi, combatti e cerchi di fare più punti nel modo che la tua fazione preferisce.",
   "id": "crescent-moon",
   "by": "Steven Mathers",
-  "y": 2022
+  "y": 2022,
+  "img": {
+   "box": "crescent-moon-scatola.jpg"
+  }
  },
  {
   "n": "The King Is Dead",
@@ -1630,7 +1636,10 @@
   "fai": "Guidi una famiglia nobile: sposi i tuoi figli per stringere alleanze, compri titoli, conquisti feudi e cerchi di farti eleggere re o papa. Gli accordi con gli altri sono fondamentali e si possono anche vincere partite insieme, ma tradire al momento giusto può valere una corona.",
   "id": "fief-france",
   "by": "Philippe Mouchebeuf",
-  "y": 1981
+  "y": 1981,
+  "img": {
+   "box": "fief-france-scatola.jpg"
+  }
  },
  {
   "n": "Imperial 2030",
@@ -1985,7 +1994,10 @@
   "fai": "Scegli una fazione e il suo terreno natale, poi trasformi le regioni attorno a te per poterci costruire case, empori, templi e fortezze. Stare vicino agli altri è utile ma pericoloso, e le innovazioni aprono strade sempre nuove. È un gestionale di grande profondità.",
   "id": "terra-mystica-l-era-delle-scoperte",
   "by": "Helge Ostertag",
-  "y": 2023
+  "y": 2023,
+  "img": {
+   "box": "terra-mystica-l-era-delle-scoperte-scatola.jpg"
+  }
  },
  {
   "n": "Puerto Rico 1897",
