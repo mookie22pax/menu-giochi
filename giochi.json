@@ -1698,7 +1698,10 @@
   "no": [
    2
   ],
-  "y": 2025
+  "y": 2025,
+  "img": {
+   "box": "limit-scatola.jpg"
+  }
  },
  {
   "n": "Voidfall",
