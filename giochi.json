@@ -2143,7 +2143,10 @@
   "fai": "Ogni giocatore guida una regione del mondo, con economie e problemi diversi. Insieme dovete ridurre le emissioni sviluppando energia pulita, aiutare i paesi più colpiti e gestire i disastri. Vincete o perdete tutti insieme.",
   "id": "e-mission",
   "by": "Matt Leacock, Matteo Menapace",
-  "y": 2023
+  "y": 2023,
+  "img": {
+   "box": "e-mission-scatola.jpg"
+  }
  },
  {
   "n": "Superclub",
