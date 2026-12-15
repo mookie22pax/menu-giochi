@@ -744,7 +744,10 @@
   "fai": "A inizio partita scegli tre Protocolli, ognuno con le sue carte e il suo stile. Poi giochi carte nelle tre linee cercando di superare l'avversario in valore e di 'compilare' i tuoi Protocolli. Gli effetti delle carte si scatenano a catena: chi compila per primo tutti e tre vince.",
   "id": "compile",
   "by": "Michael Yang",
-  "y": 2025
+  "y": 2025,
+  "img": {
+   "box": "compile-scatola.jpg"
+  }
  },
  {
   "n": "Star Wars: Il Palazzo di Jabba",
@@ -2192,7 +2195,10 @@
   "fai": "Gestisci il tuo club: compri e vendi giocatori, scegli allenatori, migliori lo stadio e affronti le partite di campionato e coppa. Ogni stagione bisogna far quadrare i conti e vincere sul campo, perché la gloria e i soldi vanno di pari passo.",
   "id": "superclub",
   "by": "Audun Egenberg",
-  "y": 2020
+  "y": 2020,
+  "img": {
+   "box": "superclub-scatola.jpg"
+  }
  },
  {
   "n": "Golden Cup",
