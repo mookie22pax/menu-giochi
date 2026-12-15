@@ -1447,7 +1447,10 @@
   "fai": "Sei uno degli spiriti dell'isola, ognuno con poteri suoi: il fulmine, l'oceano, la giungla che cresce senza sosta. Insieme agli altri giocatori espandi la tua presenza, sblocchi poteri sempre più forti e respingi gli invasori, finché la paura non li costringe a lasciare l'isola.",
   "id": "spirit-island",
   "by": "Eric Reuss",
-  "y": 2017
+  "y": 2017,
+  "img": {
+   "box": "spirit-island-scatola.jpg"
+  }
  },
  {
   "n": "Dune",
@@ -1667,7 +1670,10 @@
   "fai": "Non giochi una nazione, ma un investitore internazionale: compri titoli di stato e chi ha più quote di un paese ne prende il comando. Lo guidi tra produzione, flotte, eserciti e tasse, sapendo che il controllo può passare a un altro giocatore in qualsiasi momento. Vince chi ha il portafoglio più ricco.",
   "id": "imperial-2030",
   "by": "Mac Gerdts",
-  "y": 2009
+  "y": 2009,
+  "img": {
+   "box": "imperial-2030-scatola.jpg"
+  }
  },
  {
   "n": "Limit",
@@ -1731,7 +1737,10 @@
   "fai": "Guidi una casata: esplori la galassia, colonizzi sistemi, sviluppi industria e tecnologia, costruisci flotte e affronti la minaccia del Vuoto. È un gioco lungo e profondo, dove ogni epoca cambia gli obiettivi, e si può giocare anche in modalità cooperativa.",
   "id": "voidfall",
   "by": "Nigel Buckle, Dávid Turczi",
-  "y": 2023
+  "y": 2023,
+  "img": {
+   "box": "voidfall-scatola.jpg"
+  }
  },
  {
   "n": "Twilight Struggle",
@@ -1852,7 +1861,10 @@
   "fai": "Un lato è l'Impero, che deve scovare la base ribelle e distruggerla. L'altro è la Ribellione, che deve resistere abbastanza a lungo e guadagnare il sostegno della galassia. Gli eroi come Luke, Leia e Vader partono in missione, e le battaglie si combattono con decine di miniature.",
   "id": "star-wars-rebellion",
   "by": "Corey Konieczka",
-  "y": 2016
+  "y": 2016,
+  "img": {
+   "box": "star-wars-rebellion-scatola.jpg"
+  }
  },
  {
   "n": "Barrage",
@@ -1879,7 +1891,10 @@
   "fai": "Guidi una compagnia: costruisci dighe, condotte e centrali usando escavatori e betoniere che restano bloccati per vari turni. Devi intercettare l'acqua prima degli avversari, o sfruttare quella che scende dalle loro dighe, per produrre energia e completare i contratti.",
   "id": "barrage",
   "by": "Tommaso Battista, Simone Luciani",
-  "y": 2019
+  "y": 2019,
+  "img": {
+   "box": "barrage-scatola.jpg"
+  }
  },
  {
   "n": "Le Havre",
