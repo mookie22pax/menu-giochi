@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="menu-version" content="1797362778">
+<meta name="menu-version" content="1797362909">
 <title>Menù dei giochi</title>
 <meta name="claude:search" content="Un menù dei giochi da tavolo di una collezione privata, diviso in portate colorate come family, party, giochi di carte, astratti, wargame e gestionali. Gli ospiti filtrano per numero di giocatori, durata, giochi per due e collaborativi, ordinano per complessità e aprono una scheda per ogni gioco con foto, autore, durata, peso, categorie, meccanismi e una breve presentazione. Grafica da tavolo verde con bollini gialli, simile alla carta di un ristorante.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -278,7 +278,7 @@ document.getElementById('sort').onchange=e=>{S.sort=e.target.value;render()};
 const tog=(id,k)=>{const b=document.getElementById(id);b.onclick=()=>{S[k]=!S[k];b.setAttribute('aria-pressed',S[k]);render()}};
 tog('f2','duo');tog('fc','coop');
 document.getElementById('q').oninput=e=>{S.q=e.target.value.trim().toLowerCase();render()};
-const VER='1797362778';
+const VER='1797362909';
 const d=new Date(+VER*1000);
 document.getElementById('foot').textContent=`${GAMES.length} giochi · aggiornato il ${d.toLocaleDateString('it-IT',{day:'numeric',month:'long'})}`;
 const check=async()=>{try{const r=await fetch('index.html?t='+Date.now(),{cache:'no-store'});const m=(await r.text()).match(/name="menu-version" content="(\d+)"/);if(m&&+m[1]>+VER)location.replace(location.pathname+'?v='+m[1])}catch(e){}};
